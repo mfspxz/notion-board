@@ -1,0 +1,1 @@
+{"data":{"data_source_urls":["collection://75bce625-e09f-407a-aa66-230547575b4e"],"query":"SELECT \"Name\", \"Status\", \"Project\", \"url\" FROM \"collection://75bce625-e09f-407a-aa66-230547575b4e\""}}

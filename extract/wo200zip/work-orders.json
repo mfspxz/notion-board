@@ -1,0 +1,2582 @@
+{
+  "schema_version": 1,
+  "task_count": 200,
+  "instructions": "START-HERE-MUSE.md",
+  "tasks": [
+    {
+      "id": "WO-001",
+      "section": "01 \u00b7 Open the campaign",
+      "source_inputs": "RFC \u00a7\u00a71\u20133; handoff ZIP and estate registers",
+      "depends_on": [],
+      "action": "Verify every bundled recovery payload against recovery-receipt.json.",
+      "acceptance": "Five exact length/hash matches, with original relative paths.",
+      "evidence_key": "work-orders/WO-001/receipt",
+      "initial_status": "unassessed"
+    },
+    {
+      "id": "WO-002",
+      "section": "01 \u00b7 Open the campaign",
+      "source_inputs": "RFC \u00a7\u00a71\u20133; handoff ZIP and estate registers",
+      "depends_on": [
+        "WO-001"
+      ],
+      "action": "Pin the recovery interval starting 2026-02-16 00:00 America/Vancouver and record a UTC upper watermark per source.",
+      "acceptance": "Boundary fixtures include the first instant and defer events beyond each watermark to the delta queue.",
+      "evidence_key": "work-orders/WO-002/receipt",
+      "initial_status": "unassessed"
+    },
+    {
+      "id": "WO-003",
+      "section": "01 \u00b7 Open the campaign",
+      "source_inputs": "RFC \u00a7\u00a71\u20133; handoff ZIP and estate registers",
+      "depends_on": [
+        "WO-001"
+      ],
+      "action": "Resolve the master inventory, recovery trail, REGISTER, requirement matrix and ledger by stable locator.",
+      "acceptance": "Five entries with version/hash or a named access gap and last successful locator.",
+      "evidence_key": "work-orders/WO-003/receipt",
+      "initial_status": "unassessed"
+    },
+    {
+      "id": "WO-004",
+      "section": "01 \u00b7 Open the campaign",
+      "source_inputs": "RFC \u00a7\u00a71\u20133; handoff ZIP and estate registers",
+      "depends_on": [
+        "WO-001"
+      ],
+      "action": "Map the RFC\u2019s six work packages to existing owners, work orders and receipts.",
+      "acceptance": "Each package links its predecessors and lists only the uncovered work.",
+      "evidence_key": "work-orders/WO-004/receipt",
+      "initial_status": "unassessed"
+    },
+    {
+      "id": "WO-005",
+      "section": "01 \u00b7 Open the campaign",
+      "source_inputs": "RFC \u00a7\u00a71\u20133; handoff ZIP and estate registers",
+      "depends_on": [
+        "WO-003"
+      ],
+      "action": "Load the T1\u2013T28 authority matrix and retain its revision.",
+      "acceptance": "A machine-readable row for each transition preserves originate, approve, execute, verify and close assignments including empty roles.",
+      "evidence_key": "work-orders/WO-005/receipt",
+      "initial_status": "unassessed"
+    },
+    {
+      "id": "WO-006",
+      "section": "01 \u00b7 Open the campaign",
+      "source_inputs": "RFC \u00a7\u00a71\u20133; handoff ZIP and estate registers",
+      "depends_on": [
+        "WO-003"
+      ],
+      "action": "Map every known recovery surface to its native owner and read interface.",
+      "acceptance": "A source register records account/root, access domain, cursor strategy and last enumeration.",
+      "evidence_key": "work-orders/WO-006/receipt",
+      "initial_status": "unassessed"
+    },
+    {
+      "id": "WO-007",
+      "section": "01 \u00b7 Open the campaign",
+      "source_inputs": "RFC \u00a7\u00a71\u20133; handoff ZIP and estate registers",
+      "depends_on": [
+        "WO-006"
+      ],
+      "action": "Inventory available scratch, persistent disk, RAM and reachable backup destinations.",
+      "acceptance": "A measured capacity sheet identifies the largest streamable unit and staging limit for this run.",
+      "evidence_key": "work-orders/WO-007/receipt",
+      "initial_status": "unassessed"
+    },
+    {
+      "id": "WO-008",
+      "section": "01 \u00b7 Open the campaign",
+      "source_inputs": "RFC \u00a7\u00a71\u20133; handoff ZIP and estate registers",
+      "depends_on": [
+        "WO-003"
+      ],
+      "action": "Bind these task IDs to the existing factory register and receipt envelope.",
+      "acceptance": "Importing the order twice produces exactly 200 logical tasks.",
+      "evidence_key": "work-orders/WO-008/receipt",
+      "initial_status": "unassessed"
+    },
+    {
+      "id": "WO-009",
+      "section": "01 \u00b7 Open the campaign",
+      "source_inputs": "RFC \u00a7\u00a71\u20133; handoff ZIP and estate registers",
+      "depends_on": [
+        "WO-008"
+      ],
+      "action": "Exercise claim expiry, retry and independent verification on a disposable receipt.",
+      "acceptance": "Two claimants produce one accepted completion and a traceable expired claim.",
+      "evidence_key": "work-orders/WO-009/receipt",
+      "initial_status": "unassessed"
+    },
+    {
+      "id": "WO-010",
+      "section": "01 \u00b7 Open the campaign",
+      "source_inputs": "RFC \u00a7\u00a71\u20133; handoff ZIP and estate registers",
+      "depends_on": [
+        "WO-008"
+      ],
+      "action": "Open the initial runnable queue from the dependency graph.",
+      "acceptance": "Every pending task has satisfied dependencies, named outstanding predecessors, or an explicit external blocker.",
+      "evidence_key": "work-orders/WO-010/receipt",
+      "initial_status": "unassessed"
+    },
+    {
+      "id": "WO-011",
+      "section": "02 \u00b7 Restore the independent baseline",
+      "source_inputs": "RFC \u00a7\u00a72, 6.1; November 23 RESTORE.md and November 20 \u00a73.10",
+      "depends_on": [
+        "WO-003"
+      ],
+      "action": "Resolve RESTORE.md, its parent, backup receipts and referenced snapshot.sha256.",
+      "acceptance": "Record provider IDs, revision dates and an independently sourced expected digest or a missing-digest case.",
+      "evidence_key": "work-orders/WO-011/receipt",
+      "initial_status": "unassessed"
+    },
+    {
+      "id": "WO-012",
+      "section": "02 \u00b7 Restore the independent baseline",
+      "source_inputs": "RFC \u00a7\u00a72, 6.1; November 23 RESTORE.md and November 20 \u00a73.10",
+      "depends_on": [
+        "WO-011"
+      ],
+      "action": "Locate db.gz.part-aa through db.gz.part-ad using folder enumeration, inventory manifests and alternate snapshots.",
+      "acceptance": "Four ordered immutable object locators with sizes, or one unresolved entry per missing suffix.",
+      "evidence_key": "work-orders/WO-012/receipt",
+      "initial_status": "unassessed"
+    },
+    {
+      "id": "WO-013",
+      "section": "02 \u00b7 Restore the independent baseline",
+      "source_inputs": "RFC \u00a7\u00a72, 6.1; November 23 RESTORE.md and November 20 \u00a73.10",
+      "depends_on": [
+        "WO-012",
+        "WO-007"
+      ],
+      "action": "Stream each available part to staging and hash it before assembly.",
+      "acceptance": "Part manifest records order, length, digest and input version; interrupted transfers resume without double-counting.",
+      "evidence_key": "work-orders/WO-013/receipt",
+      "initial_status": "unassessed"
+    },
+    {
+      "id": "WO-014",
+      "section": "02 \u00b7 Restore the independent baseline",
+      "source_inputs": "RFC \u00a7\u00a72, 6.1; November 23 RESTORE.md and November 20 \u00a73.10",
+      "depends_on": [
+        "WO-013",
+        "WO-011"
+      ],
+      "action": "Assemble in suffix order and decompress into a fresh scratch destination.",
+      "acceptance": "The reconstructed SQLite bytes match the recorded snapshot digest; a mismatch quarantines this copy.",
+      "evidence_key": "work-orders/WO-014/receipt",
+      "initial_status": "unassessed"
+    },
+    {
+      "id": "WO-015",
+      "section": "02 \u00b7 Restore the independent baseline",
+      "source_inputs": "RFC \u00a7\u00a72, 6.1; November 23 RESTORE.md and November 20 \u00a73.10",
+      "depends_on": [
+        "WO-014"
+      ],
+      "action": "Open the reconstructed DB read-only and run integrity and foreign-key checks.",
+      "acceptance": "Save actual results, SQLite version and all offending rows in a restricted evidence file.",
+      "evidence_key": "work-orders/WO-015/receipt",
+      "initial_status": "unassessed"
+    },
+    {
+      "id": "WO-016",
+      "section": "02 \u00b7 Restore the independent baseline",
+      "source_inputs": "RFC \u00a7\u00a72, 6.1; November 23 RESTORE.md and November 20 \u00a73.10",
+      "depends_on": [
+        "WO-014"
+      ],
+      "action": "Enumerate tables, indexes, migration markers, journal configuration and application version metadata.",
+      "acceptance": "Catalog includes presence and definitions of all eight proposed timeline tables, including absent ones.",
+      "evidence_key": "work-orders/WO-016/receipt",
+      "initial_status": "unassessed"
+    },
+    {
+      "id": "WO-017",
+      "section": "02 \u00b7 Restore the independent baseline",
+      "source_inputs": "RFC \u00a7\u00a72, 6.1; November 23 RESTORE.md and November 20 \u00a73.10",
+      "depends_on": [
+        "WO-015"
+      ],
+      "action": "Recount sources, chunks, embeddings and assertions from the restored snapshot.",
+      "acceptance": "Compare each with 66,395 / 1,100,276 / 474,338 / 306 and account for differences by version.",
+      "evidence_key": "work-orders/WO-017/receipt",
+      "initial_status": "unassessed"
+    },
+    {
+      "id": "WO-018",
+      "section": "02 \u00b7 Restore the independent baseline",
+      "source_inputs": "RFC \u00a7\u00a72, 6.1; November 23 RESTORE.md and November 20 \u00a73.10",
+      "depends_on": [
+        "WO-006"
+      ],
+      "action": "Resolve the G14 JSONL manifest, parts, schema-v1 SQL and frozen scratch verification DB.",
+      "acceptance": "Preservation receipt identifies every object, digest and independent copy or missing copy.",
+      "evidence_key": "work-orders/WO-018/receipt",
+      "initial_status": "unassessed"
+    },
+    {
+      "id": "WO-019",
+      "section": "02 \u00b7 Restore the independent baseline",
+      "source_inputs": "RFC \u00a7\u00a72, 6.1; November 23 RESTORE.md and November 20 \u00a73.10",
+      "depends_on": [
+        "WO-006"
+      ],
+      "action": "Establish working-DB writer ownership from process, service and job configuration evidence.",
+      "acceptance": "Every observed writer has an owner, write path and active/inactive/unknown disposition.",
+      "evidence_key": "work-orders/WO-019/receipt",
+      "initial_status": "unassessed"
+    },
+    {
+      "id": "WO-020",
+      "section": "02 \u00b7 Restore the independent baseline",
+      "source_inputs": "RFC \u00a7\u00a72, 6.1; November 23 RESTORE.md and November 20 \u00a73.10",
+      "depends_on": [
+        "WO-015",
+        "WO-016",
+        "WO-017",
+        "WO-018"
+      ],
+      "action": "Have another verifier restore or independently reopen a separately restored copy and resolve one source span.",
+      "acceptance": "Verifier receipt binds restored digest, query, span bytes and result; report which recovery stores have a tested restore.",
+      "evidence_key": "work-orders/WO-020/receipt",
+      "initial_status": "unassessed"
+    },
+    {
+      "id": "WO-021",
+      "section": "03 \u00b7 Enumerate surviving surfaces",
+      "source_inputs": "RFC \u00a73; November 23 master inventory, Drive census and recovery trail",
+      "depends_on": [
+        "WO-006"
+      ],
+      "action": "Import the 97,106-row historical Drive inventory with its snapshot date.",
+      "acceptance": "Parsed rows plus malformed rows equal the source count; original provider identifiers survive.",
+      "evidence_key": "work-orders/WO-021/receipt",
+      "initial_status": "unassessed"
+    },
+    {
+      "id": "WO-022",
+      "section": "03 \u00b7 Enumerate surviving surfaces",
+      "source_inputs": "RFC \u00a73; November 23 master inventory, Drive census and recovery trail",
+      "depends_on": [
+        "WO-021"
+      ],
+      "action": "Walk current Drive roots with pagination, including shared areas accessible to the project.",
+      "acceptance": "Per-root cursor chain reaches exhaustion or a recorded provider/access error.",
+      "evidence_key": "work-orders/WO-022/receipt",
+      "initial_status": "unassessed"
+    },
+    {
+      "id": "WO-023",
+      "section": "03 \u00b7 Enumerate surviving surfaces",
+      "source_inputs": "RFC \u00a73; November 23 master inventory, Drive census and recovery trail",
+      "depends_on": [
+        "WO-022"
+      ],
+      "action": "Reconcile historical and current Drive IDs and versions.",
+      "acceptance": "Produce historical-only, live-only, unchanged and changed sets with exact cardinalities.",
+      "evidence_key": "work-orders/WO-023/receipt",
+      "initial_status": "unassessed"
+    },
+    {
+      "id": "WO-024",
+      "section": "03 \u00b7 Enumerate surviving surfaces",
+      "source_inputs": "RFC \u00a73; November 23 master inventory, Drive census and recovery trail",
+      "depends_on": [
+        "WO-021"
+      ],
+      "action": "Identify the 50-Archives subtree by root ID and enumerate descendants.",
+      "acceptance": "Compare actual observed counts and bytes against the historical 59,704 items / 201.4 GB without adding overlapping inventories.",
+      "evidence_key": "work-orders/WO-024/receipt",
+      "initial_status": "unassessed"
+    },
+    {
+      "id": "WO-025",
+      "section": "03 \u00b7 Enumerate surviving surfaces",
+      "source_inputs": "RFC \u00a73; November 23 master inventory, Drive census and recovery trail",
+      "depends_on": [
+        "WO-006"
+      ],
+      "action": "Inventory both GitHub identities, GitLab mirrors and local-only repository roots.",
+      "acceptance": "Every observed repo has origin, branch/ref inventory, tip and source date; identical names retain separate origins.",
+      "evidence_key": "work-orders/WO-025/receipt",
+      "initial_status": "unassessed"
+    },
+    {
+      "id": "WO-026",
+      "section": "03 \u00b7 Enumerate surviving surfaces",
+      "source_inputs": "RFC \u00a73; November 23 master inventory, Drive census and recovery trail",
+      "depends_on": [
+        "WO-006"
+      ],
+      "action": "Inventory Takeout trees and ChatGPT, Claude, Gemini, Meta/Muse, Google Chat and miscellaneous exports.",
+      "acceptance": "Record export or account ID, date span, part count, attachments path and accessible status per instance.",
+      "evidence_key": "work-orders/WO-026/receipt",
+      "initial_status": "unassessed"
+    },
+    {
+      "id": "WO-027",
+      "section": "03 \u00b7 Enumerate surviving surfaces",
+      "source_inputs": "RFC \u00a73; November 23 master inventory, Drive census and recovery trail",
+      "depends_on": [
+        "WO-006"
+      ],
+      "action": "Inventory device images, phone backups, local worktrees, snapshots, WAL companions and repacked drives.",
+      "acceptance": "One locator per occurrence including unavailable devices and last-known backups.",
+      "evidence_key": "work-orders/WO-027/receipt",
+      "initial_status": "unassessed"
+    },
+    {
+      "id": "WO-028",
+      "section": "03 \u00b7 Enumerate surviving surfaces",
+      "source_inputs": "RFC \u00a73; November 23 master inventory, Drive census and recovery trail",
+      "depends_on": [
+        "WO-006"
+      ],
+      "action": "Inventory Library files, permitted mail/message attachments, manuals, releases, APKs and visual/audio assets.",
+      "acceptance": "Each source class has a cursor, count and proof of exhaustion or a documented gap.",
+      "evidence_key": "work-orders/WO-028/receipt",
+      "initial_status": "unassessed"
+    },
+    {
+      "id": "WO-029",
+      "section": "03 \u00b7 Enumerate surviving surfaces",
+      "source_inputs": "RFC \u00a73; November 23 master inventory, Drive census and recovery trail",
+      "depends_on": [
+        "WO-023",
+        "WO-025",
+        "WO-026",
+        "WO-027",
+        "WO-028"
+      ],
+      "action": "Compare references from backup manifests and operator inventories to the live source register.",
+      "acceptance": "Every newly named source is registered or linked to an existing occurrence with evidence.",
+      "evidence_key": "work-orders/WO-029/receipt",
+      "initial_status": "unassessed"
+    },
+    {
+      "id": "WO-030",
+      "section": "03 \u00b7 Enumerate surviving surfaces",
+      "source_inputs": "RFC \u00a73; November 23 master inventory, Drive census and recovery trail",
+      "depends_on": [
+        "WO-021",
+        "WO-024",
+        "WO-029"
+      ],
+      "action": "Build the first source-by-month matrix from February 16 through the campaign watermark.",
+      "acceptance": "Every source has a row for every applicable month, including unknown cardinality and zero observed items.",
+      "evidence_key": "work-orders/WO-030/receipt",
+      "initial_status": "unassessed"
+    },
+    {
+      "id": "WO-031",
+      "section": "04 \u00b7 Preserve bytes and provenance",
+      "source_inputs": "RFC \u00a73; source register, backup policy, existing sidecar and receipt formats",
+      "depends_on": [
+        "WO-006",
+        "WO-007"
+      ],
+      "action": "Give ingestion workers read-only source handles and separate staging credentials.",
+      "acceptance": "Disposable fixture proves source write/delete refusal while staging writes succeed.",
+      "evidence_key": "work-orders/WO-031/receipt",
+      "initial_status": "unassessed"
+    },
+    {
+      "id": "WO-032",
+      "section": "04 \u00b7 Preserve bytes and provenance",
+      "source_inputs": "RFC \u00a73; source register, backup policy, existing sidecar and receipt formats",
+      "depends_on": [
+        "WO-031"
+      ],
+      "action": "Stream a source object into content-addressed staging using the estate digest convention.",
+      "acceptance": "Two reads of fixed bytes produce equal digest and size; partial reads never publish a completed blob.",
+      "evidence_key": "work-orders/WO-032/receipt",
+      "initial_status": "unassessed"
+    },
+    {
+      "id": "WO-033",
+      "section": "04 \u00b7 Preserve bytes and provenance",
+      "source_inputs": "RFC \u00a73; source register, backup policy, existing sidecar and receipt formats",
+      "depends_on": [
+        "WO-032"
+      ],
+      "action": "Assign occurrence IDs using native source, revision, locator and member identity.",
+      "acceptance": "Equal bytes in two distinct locations create two occurrences pointing to one content object.",
+      "evidence_key": "work-orders/WO-033/receipt",
+      "initial_status": "unassessed"
+    },
+    {
+      "id": "WO-034",
+      "section": "04 \u00b7 Preserve bytes and provenance",
+      "source_inputs": "RFC \u00a73; source register, backup policy, existing sidecar and receipt formats",
+      "depends_on": [
+        "WO-033"
+      ],
+      "action": "Emit typed sidecars linking occurrence, parent, digest, extractor version, time assertions, access and build ID.",
+      "acceptance": "A schema validator accepts a complete sidecar and rejects a missing source locator.",
+      "evidence_key": "work-orders/WO-034/receipt",
+      "initial_status": "unassessed"
+    },
+    {
+      "id": "WO-035",
+      "section": "04 \u00b7 Preserve bytes and provenance",
+      "source_inputs": "RFC \u00a73; source register, backup policy, existing sidecar and receipt formats",
+      "depends_on": [
+        "WO-034"
+      ],
+      "action": "Persist raw timestamp text, timezone, precision and normalized instant or interval.",
+      "acceptance": "Ambiguous day-only dates retain their interval; missing zones retain their uncertainty.",
+      "evidence_key": "work-orders/WO-035/receipt",
+      "initial_status": "unassessed"
+    },
+    {
+      "id": "WO-036",
+      "section": "04 \u00b7 Preserve bytes and provenance",
+      "source_inputs": "RFC \u00a73; source register, backup policy, existing sidecar and receipt formats",
+      "depends_on": [
+        "WO-034"
+      ],
+      "action": "Propagate source access restrictions into descendants and derived data.",
+      "acceptance": "A restricted source produces restricted chunks, graph edges and embedding metadata.",
+      "evidence_key": "work-orders/WO-036/receipt",
+      "initial_status": "unassessed"
+    },
+    {
+      "id": "WO-037",
+      "section": "04 \u00b7 Preserve bytes and provenance",
+      "source_inputs": "RFC \u00a73; source register, backup policy, existing sidecar and receipt formats",
+      "depends_on": [
+        "WO-032"
+      ],
+      "action": "Resume one interrupted multi-part transfer using stored cursor and observed source version.",
+      "acceptance": "Final digest equals uninterrupted transfer; a changed source version starts a separate occurrence.",
+      "evidence_key": "work-orders/WO-037/receipt",
+      "initial_status": "unassessed"
+    },
+    {
+      "id": "WO-038",
+      "section": "04 \u00b7 Preserve bytes and provenance",
+      "source_inputs": "RFC \u00a73; source register, backup policy, existing sidecar and receipt formats",
+      "depends_on": [
+        "WO-032"
+      ],
+      "action": "Preserve malformed, encrypted and unsupported objects with their exact original bytes.",
+      "acceptance": "Each fixture remains byte-retrievable and carries a distinct processing reason.",
+      "evidence_key": "work-orders/WO-038/receipt",
+      "initial_status": "unassessed"
+    },
+    {
+      "id": "WO-039",
+      "section": "04 \u00b7 Preserve bytes and provenance",
+      "source_inputs": "RFC \u00a73; source register, backup policy, existing sidecar and receipt formats",
+      "depends_on": [
+        "WO-034"
+      ],
+      "action": "Copy staging manifests and selected sole-surviving sources to the independently located backup destination.",
+      "acceptance": "A verifier retrieves by digest using only the backup locator.",
+      "evidence_key": "work-orders/WO-039/receipt",
+      "initial_status": "unassessed"
+    },
+    {
+      "id": "WO-040",
+      "section": "04 \u00b7 Preserve bytes and provenance",
+      "source_inputs": "RFC \u00a73; source register, backup policy, existing sidecar and receipt formats",
+      "depends_on": [
+        "WO-033",
+        "WO-034",
+        "WO-035",
+        "WO-036",
+        "WO-037",
+        "WO-038",
+        "WO-039"
+      ],
+      "action": "Run a preservation audit from five heterogeneous sidecars back to source occurrences.",
+      "acceptance": "Five round trips match, including a duplicate, a restricted item and an unknown timestamp.",
+      "evidence_key": "work-orders/WO-040/receipt",
+      "initial_status": "unassessed"
+    },
+    {
+      "id": "WO-041",
+      "section": "05 \u00b7 Open containers and chase references",
+      "source_inputs": "RFC \u00a7\u00a72\u20133; cleanup report, pack index and source register",
+      "depends_on": [
+        "WO-024",
+        "WO-031"
+      ],
+      "action": "Classify every archive candidate by byte signature and container format.",
+      "acceptance": "Suspected containers with misleading names receive measured formats or explicit unknowns.",
+      "evidence_key": "work-orders/WO-041/receipt",
+      "initial_status": "unassessed"
+    },
+    {
+      "id": "WO-042",
+      "section": "05 \u00b7 Open containers and chase references",
+      "source_inputs": "RFC \u00a7\u00a72\u20133; cleanup report, pack index and source register",
+      "depends_on": [
+        "WO-041",
+        "WO-007"
+      ],
+      "action": "Implement or reuse bounded archive enumeration in the Rust ingestion path.",
+      "acceptance": "Traversal and expansion fixtures remain confined to staging; bounded jobs resume at a member cursor.",
+      "evidence_key": "work-orders/WO-042/receipt",
+      "initial_status": "unassessed"
+    },
+    {
+      "id": "WO-043",
+      "section": "05 \u00b7 Open containers and chase references",
+      "source_inputs": "RFC \u00a7\u00a72\u20133; cleanup report, pack index and source register",
+      "depends_on": [
+        "WO-042"
+      ],
+      "action": "Register nested members with parent occurrence, member ordinal/path and size.",
+      "acceptance": "A nested ZIP within a TAR resolves from inner payload to outer source in two parent hops.",
+      "evidence_key": "work-orders/WO-043/receipt",
+      "initial_status": "unassessed"
+    },
+    {
+      "id": "WO-044",
+      "section": "05 \u00b7 Open containers and chase references",
+      "source_inputs": "RFC \u00a7\u00a72\u20133; cleanup report, pack index and source register",
+      "depends_on": [
+        "WO-042"
+      ],
+      "action": "Handle duplicate member names, unsafe paths, symlinks and special entries as observations.",
+      "acceptance": "Colliding names retain distinct IDs; special entries never become live devices or links in the output tree.",
+      "evidence_key": "work-orders/WO-044/receipt",
+      "initial_status": "unassessed"
+    },
+    {
+      "id": "WO-045",
+      "section": "05 \u00b7 Open containers and chase references",
+      "source_inputs": "RFC \u00a7\u00a72\u20133; cleanup report, pack index and source register",
+      "depends_on": [
+        "WO-001",
+        "WO-032"
+      ],
+      "action": "Resolve the original supplied Repomix by the receipt\u2019s SHA-256 and verify the full member index.",
+      "acceptance": "Exactly 3,834 byte ranges hash correctly against the 32,568,767-byte input.",
+      "evidence_key": "work-orders/WO-045/receipt",
+      "initial_status": "unassessed"
+    },
+    {
+      "id": "WO-046",
+      "section": "05 \u00b7 Open containers and chase references",
+      "source_inputs": "RFC \u00a7\u00a72\u20133; cleanup report, pack index and source register",
+      "depends_on": [
+        "WO-045"
+      ],
+      "action": "Add static extraction for Repomix members to the normal ingestion route.",
+      "acceptance": "A normal ingest recovers the five scheduler digests from their stored offsets.",
+      "evidence_key": "work-orders/WO-046/receipt",
+      "initial_status": "unassessed"
+    },
+    {
+      "id": "WO-047",
+      "section": "05 \u00b7 Open containers and chase references",
+      "source_inputs": "RFC \u00a7\u00a72\u20133; cleanup report, pack index and source register",
+      "depends_on": [
+        "WO-041"
+      ],
+      "action": "Resolve the 32 cleanup ZIPs and both lane receipts from the archive report.",
+      "acceptance": "Each ZIP matches its reported locator/size and digest where available; all mismatches remain separate cases.",
+      "evidence_key": "work-orders/WO-047/receipt",
+      "initial_status": "unassessed"
+    },
+    {
+      "id": "WO-048",
+      "section": "05 \u00b7 Open containers and chase references",
+      "source_inputs": "RFC \u00a7\u00a72\u20133; cleanup report, pack index and source register",
+      "depends_on": [
+        "WO-043",
+        "WO-047"
+      ],
+      "action": "Enumerate cleanup ZIP interiors, including 19 scratch ZIPs, and reconcile named exclusions.",
+      "acceptance": "Member manifests identify the reported six skipped special files separately from missing regular files.",
+      "evidence_key": "work-orders/WO-048/receipt",
+      "initial_status": "unassessed"
+    },
+    {
+      "id": "WO-049",
+      "section": "05 \u00b7 Open containers and chase references",
+      "source_inputs": "RFC \u00a7\u00a72\u20133; cleanup report, pack index and source register",
+      "depends_on": [
+        "WO-043",
+        "WO-046"
+      ],
+      "action": "Extract references from manifests, imports, Markdown links, asset registries and attachment placeholders.",
+      "acceptance": "Each pointer records source span, expected target and resolution status.",
+      "evidence_key": "work-orders/WO-049/receipt",
+      "initial_status": "unassessed"
+    },
+    {
+      "id": "WO-050",
+      "section": "05 \u00b7 Open containers and chase references",
+      "source_inputs": "RFC \u00a7\u00a72\u20133; cleanup report, pack index and source register",
+      "depends_on": [
+        "WO-041",
+        "WO-042",
+        "WO-043",
+        "WO-044",
+        "WO-048",
+        "WO-049"
+      ],
+      "action": "Process the archive queue to exhaustion, reopening the queue on discovery of nested containers.",
+      "acceptance": "Distinct counts for fully expanded, partially expanded and unopened containers sum to the frozen denominator.",
+      "evidence_key": "work-orders/WO-050/receipt",
+      "initial_status": "unassessed"
+    },
+    {
+      "id": "WO-051",
+      "section": "06 \u00b7 Recover historical witnesses",
+      "source_inputs": "RFC \u00a7\u00a72\u20133; GEE OKAY, February registry and Muse drift list",
+      "depends_on": [
+        "WO-001",
+        "WO-045"
+      ],
+      "action": "Register the Python lane, both Rust source files, Cargo.toml and Fyre Fest scenario separately.",
+      "acceptance": "Exactly five occurrences resolve to verified pack spans and parse status.",
+      "evidence_key": "work-orders/WO-051/receipt",
+      "initial_status": "unassessed"
+    },
+    {
+      "id": "WO-052",
+      "section": "06 \u00b7 Recover historical witnesses",
+      "source_inputs": "RFC \u00a7\u00a72\u20133; GEE OKAY, February registry and Muse drift list",
+      "depends_on": [
+        "WO-051"
+      ],
+      "action": "Inspect package declarations, module references and web-app references without executing recovered code.",
+      "acceptance": "Dependency list distinguishes packed implementation, external dependency and missing local source.",
+      "evidence_key": "work-orders/WO-052/receipt",
+      "initial_status": "unassessed"
+    },
+    {
+      "id": "WO-053",
+      "section": "06 \u00b7 Recover historical witnesses",
+      "source_inputs": "RFC \u00a7\u00a72\u20133; GEE OKAY, February registry and Muse drift list",
+      "depends_on": [
+        "WO-052"
+      ],
+      "action": "Search for the missing scheduler web app by symbols, routes, lane name, filenames and archive parentage.",
+      "acceptance": "Search log lists queried surfaces, hits, byte-backed recoveries and outstanding pointers.",
+      "evidence_key": "work-orders/WO-053/receipt",
+      "initial_status": "unassessed"
+    },
+    {
+      "id": "WO-054",
+      "section": "06 \u00b7 Recover historical witnesses",
+      "source_inputs": "RFC \u00a7\u00a72\u20133; GEE OKAY, February registry and Muse drift list",
+      "depends_on": [
+        "WO-051"
+      ],
+      "action": "Link scheduler descendants in SHAMBHALA, Chainstay and Freehub to source-backed lineage assertions.",
+      "acceptance": "Each edge points to a declaration or matching behavior; uncertain ancestry retains an unknown verdict.",
+      "evidence_key": "work-orders/WO-054/receipt",
+      "initial_status": "unassessed"
+    },
+    {
+      "id": "WO-055",
+      "section": "06 \u00b7 Recover historical witnesses",
+      "source_inputs": "RFC \u00a7\u00a72\u20133; GEE OKAY, February registry and Muse drift list",
+      "depends_on": [
+        "WO-051"
+      ],
+      "action": "Append a superseding finding to the WO-03 search history.",
+      "acceptance": "Both the older search scope and newer five-file recovery are visible in an as-of query.",
+      "evidence_key": "work-orders/WO-055/receipt",
+      "initial_status": "unassessed"
+    },
+    {
+      "id": "WO-056",
+      "section": "06 \u00b7 Recover historical witnesses",
+      "source_inputs": "RFC \u00a7\u00a72\u20133; GEE OKAY, February registry and Muse drift list",
+      "depends_on": [
+        "WO-026"
+      ],
+      "action": "Locate the February art registry and distinguish delivered assets from queued concepts.",
+      "acceptance": "Four claimed SVG deliveries have individual pointer rows; queued work retains its authored status.",
+      "evidence_key": "work-orders/WO-056/receipt",
+      "initial_status": "unassessed"
+    },
+    {
+      "id": "WO-057",
+      "section": "06 \u00b7 Recover historical witnesses",
+      "source_inputs": "RFC \u00a7\u00a72\u20133; GEE OKAY, February registry and Muse drift list",
+      "depends_on": [
+        "WO-056",
+        "WO-049"
+      ],
+      "action": "Search for each SVG by basename, SVG content, archive membership and referenced design material.",
+      "acceptance": "Each pointer resolves to matching bytes or a loss case with the exact searches performed.",
+      "evidence_key": "work-orders/WO-057/receipt",
+      "initial_status": "unassessed"
+    },
+    {
+      "id": "WO-058",
+      "section": "06 \u00b7 Recover historical witnesses",
+      "source_inputs": "RFC \u00a7\u00a72\u20133; GEE OKAY, February registry and Muse drift list",
+      "depends_on": [
+        "WO-026"
+      ],
+      "action": "Locate the Muse conversations export, signed drift-missing-eseqs list and export completion receipt.",
+      "acceptance": "Digest, signature verification result and watermarks identify the export and expected 356 IDs.",
+      "evidence_key": "work-orders/WO-058/receipt",
+      "initial_status": "unassessed"
+    },
+    {
+      "id": "WO-059",
+      "section": "06 \u00b7 Recover historical witnesses",
+      "source_inputs": "RFC \u00a7\u00a72\u20133; GEE OKAY, February registry and Muse drift list",
+      "depends_on": [
+        "WO-058"
+      ],
+      "action": "Join the 356 expected IDs individually against export and accessible live sources.",
+      "acceptance": "Exactly 356 reconciliation rows distinguish export-only, present in both, conflicting and missing.",
+      "evidence_key": "work-orders/WO-059/receipt",
+      "initial_status": "unassessed"
+    },
+    {
+      "id": "WO-060",
+      "section": "06 \u00b7 Recover historical witnesses",
+      "source_inputs": "RFC \u00a7\u00a72\u20133; GEE OKAY, February registry and Muse drift list",
+      "depends_on": [
+        "WO-058"
+      ],
+      "action": "Ingest events beyond export cursor 110874 as a separately sourced tail through a fixed watermark.",
+      "acceptance": "Cursor continuity, overlaps and any gaps are recorded without overwriting export observations.",
+      "evidence_key": "work-orders/WO-060/receipt",
+      "initial_status": "unassessed"
+    },
+    {
+      "id": "WO-061",
+      "section": "07 \u00b7 Recover work beyond known project names",
+      "source_inputs": "RFC \u00a73; source register and month matrix",
+      "depends_on": [
+        "WO-025",
+        "WO-031"
+      ],
+      "action": "Snapshot accessible Git refs, tags, stashes and recoverable historical objects using a read-only copy.",
+      "acceptance": "Ref counts and object reachability report identify source-only branches and gaps.",
+      "evidence_key": "work-orders/WO-061/receipt",
+      "initial_status": "unassessed"
+    },
+    {
+      "id": "WO-062",
+      "section": "07 \u00b7 Recover work beyond known project names",
+      "source_inputs": "RFC \u00a73; source register and month matrix",
+      "depends_on": [
+        "WO-061"
+      ],
+      "action": "Match committed blobs, uncommitted worktree files, patches and repomix spans by digest.",
+      "acceptance": "Recovered edits retain origin, path and revision; identical files preserve all occurrence links.",
+      "evidence_key": "work-orders/WO-062/receipt",
+      "initial_status": "unassessed"
+    },
+    {
+      "id": "WO-063",
+      "section": "07 \u00b7 Recover work beyond known project names",
+      "source_inputs": "RFC \u00a73; source register and month matrix",
+      "depends_on": [
+        "WO-026",
+        "WO-031"
+      ],
+      "action": "Parse full chat exports with branches, edits, provider message IDs and attachments.",
+      "acceptance": "Per export, parsed, failed and excluded records reconcile to the source enumeration.",
+      "evidence_key": "work-orders/WO-063/receipt",
+      "initial_status": "unassessed"
+    },
+    {
+      "id": "WO-064",
+      "section": "07 \u00b7 Recover work beyond known project names",
+      "source_inputs": "RFC \u00a73; source register and month matrix",
+      "depends_on": [
+        "WO-063"
+      ],
+      "action": "Extract fenced code, pasted specs and generated artifacts with message and span provenance.",
+      "acceptance": "Repeated and edited snippets are independently reachable and labeled as chat-derived.",
+      "evidence_key": "work-orders/WO-064/receipt",
+      "initial_status": "unassessed"
+    },
+    {
+      "id": "WO-065",
+      "section": "07 \u00b7 Recover work beyond known project names",
+      "source_inputs": "RFC \u00a73; source register and month matrix",
+      "depends_on": [
+        "WO-028",
+        "WO-031"
+      ],
+      "action": "Resolve accessible mail and message attachment bytes using native attachment IDs.",
+      "acceptance": "Every attachment placeholder either has hash/length or an explicit unresolved reason.",
+      "evidence_key": "work-orders/WO-065/receipt",
+      "initial_status": "unassessed"
+    },
+    {
+      "id": "WO-066",
+      "section": "07 \u00b7 Recover work beyond known project names",
+      "source_inputs": "RFC \u00a73; source register and month matrix",
+      "depends_on": [
+        "WO-027",
+        "WO-031"
+      ],
+      "action": "Enumerate media, screenshots, audio, builds and APKs from backups and device exports.",
+      "acceptance": "Catalog separates original source, binary release, rendered output and metadata-only witness.",
+      "evidence_key": "work-orders/WO-066/receipt",
+      "initial_status": "unassessed"
+    },
+    {
+      "id": "WO-067",
+      "section": "07 \u00b7 Recover work beyond known project names",
+      "source_inputs": "RFC \u00a73; source register and month matrix",
+      "depends_on": [
+        "WO-026",
+        "WO-031"
+      ],
+      "action": "Process Takeout parts and extracted trees, matching repeated exports at occurrence level.",
+      "acceptance": "Every enumerated part and attachment has a terminal processing result and unique source provenance.",
+      "evidence_key": "work-orders/WO-067/receipt",
+      "initial_status": "unassessed"
+    },
+    {
+      "id": "WO-068",
+      "section": "07 \u00b7 Recover work beyond known project names",
+      "source_inputs": "RFC \u00a73; source register and month matrix",
+      "depends_on": [
+        "WO-030",
+        "WO-049"
+      ],
+      "action": "Query monthly gaps by function, symbols, former names, clients, dates and quoted phrases.",
+      "acceptance": "For each flagged gap, retain query, corpus revision, coverage and candidate IDs.",
+      "evidence_key": "work-orders/WO-068/receipt",
+      "initial_status": "unassessed"
+    },
+    {
+      "id": "WO-069",
+      "section": "07 \u00b7 Recover work beyond known project names",
+      "source_inputs": "RFC \u00a73; source register and month matrix",
+      "depends_on": [
+        "WO-053",
+        "WO-057",
+        "WO-062",
+        "WO-064",
+        "WO-065",
+        "WO-066",
+        "WO-067",
+        "WO-068"
+      ],
+      "action": "Follow newly discovered roots through the same census and extraction pipeline.",
+      "acceptance": "A repeat sweep adds zero new accessible roots at the fixed watermark or records outstanding new roots.",
+      "evidence_key": "work-orders/WO-069/receipt",
+      "initial_status": "unassessed"
+    },
+    {
+      "id": "WO-070",
+      "section": "07 \u00b7 Recover work beyond known project names",
+      "source_inputs": "RFC \u00a73; source register and month matrix",
+      "depends_on": [
+        "WO-059",
+        "WO-060",
+        "WO-069"
+      ],
+      "action": "Publish the loss register with last sighting, surviving derivatives and next reachable evidence source.",
+      "acceptance": "Every unresolved pointer has a stable ID; no reconstructed artifact is classified as an original.",
+      "evidence_key": "work-orders/WO-070/receipt",
+      "initial_status": "unassessed"
+    },
+    {
+      "id": "WO-071",
+      "section": "08 \u00b7 Reconcile the timeline schema",
+      "source_inputs": "RFC \u00a7\u00a73, 6.3; restored DB, eight-table proposal and working schema",
+      "depends_on": [
+        "WO-016",
+        "WO-018"
+      ],
+      "action": "Diff extraction_runs and timeline_builds against the adopted definitions or proposed v1.",
+      "acceptance": "Column, key and lifecycle differences include version and source evidence.",
+      "evidence_key": "work-orders/WO-071/receipt",
+      "initial_status": "unassessed"
+    },
+    {
+      "id": "WO-072",
+      "section": "08 \u00b7 Reconcile the timeline schema",
+      "source_inputs": "RFC \u00a7\u00a73, 6.3; restored DB, eight-table proposal and working schema",
+      "depends_on": [
+        "WO-016",
+        "WO-018"
+      ],
+      "action": "Diff source_events and timestamp_assertions including missing hashes and uncertain dates.",
+      "acceptance": "A February fixture has traceable raw time, computed hash and reproducible identity.",
+      "evidence_key": "work-orders/WO-072/receipt",
+      "initial_status": "unassessed"
+    },
+    {
+      "id": "WO-073",
+      "section": "08 \u00b7 Reconcile the timeline schema",
+      "source_inputs": "RFC \u00a7\u00a73, 6.3; restored DB, eight-table proposal and working schema",
+      "depends_on": [
+        "WO-016",
+        "WO-018"
+      ],
+      "action": "Diff assertions and assertion_evidence including the 306-assertion baseline.",
+      "acceptance": "Report orphan checks, source locator strategy and assertion multiplicity.",
+      "evidence_key": "work-orders/WO-073/receipt",
+      "initial_status": "unassessed"
+    },
+    {
+      "id": "WO-074",
+      "section": "08 \u00b7 Reconcile the timeline schema",
+      "source_inputs": "RFC \u00a7\u00a73, 6.3; restored DB, eight-table proposal and working schema",
+      "depends_on": [
+        "WO-016",
+        "WO-018"
+      ],
+      "action": "Diff event_duplicates and exclusion_records against the duplicate and exception semantics.",
+      "acceptance": "Exact copies, near matches and explicit exclusions map to distinct records.",
+      "evidence_key": "work-orders/WO-074/receipt",
+      "initial_status": "unassessed"
+    },
+    {
+      "id": "WO-075",
+      "section": "08 \u00b7 Reconcile the timeline schema",
+      "source_inputs": "RFC \u00a7\u00a73, 6.3; restored DB, eight-table proposal and working schema",
+      "depends_on": [
+        "WO-071",
+        "WO-072",
+        "WO-073",
+        "WO-074"
+      ],
+      "action": "Resolve graph-triple linkage with the existing schema owner or recover the recorded decision.",
+      "acceptance": "Decision fixture traces a triple to assertion and evidence while preserving source vocabulary.",
+      "evidence_key": "work-orders/WO-075/receipt",
+      "initial_status": "unassessed"
+    },
+    {
+      "id": "WO-076",
+      "section": "08 \u00b7 Reconcile the timeline schema",
+      "source_inputs": "RFC \u00a7\u00a73, 6.3; restored DB, eight-table proposal and working schema",
+      "depends_on": [
+        "WO-075"
+      ],
+      "action": "Implement only the schema delta required by the adopted decision on a disposable restored copy.",
+      "acceptance": "Migration is versioned, rerunnable and preserves pre-existing records and foreign keys.",
+      "evidence_key": "work-orders/WO-076/receipt",
+      "initial_status": "unassessed"
+    },
+    {
+      "id": "WO-077",
+      "section": "08 \u00b7 Reconcile the timeline schema",
+      "source_inputs": "RFC \u00a7\u00a73, 6.3; restored DB, eight-table proposal and working schema",
+      "depends_on": [
+        "WO-076"
+      ],
+      "action": "Exercise original smoke corpus of 30 FlashLLM records and 20 February records if available.",
+      "acceptance": "Produce per-record input\u2192output reconciliation; missing original fixtures are called out individually.",
+      "evidence_key": "work-orders/WO-077/receipt",
+      "initial_status": "unassessed"
+    },
+    {
+      "id": "WO-078",
+      "section": "08 \u00b7 Reconcile the timeline schema",
+      "source_inputs": "RFC \u00a7\u00a73, 6.3; restored DB, eight-table proposal and working schema",
+      "depends_on": [
+        "WO-076"
+      ],
+      "action": "Simulate interruption at migration transaction boundaries on a copy.",
+      "acceptance": "Reopening yields a consistent pre- or post-migration database with recoverable status.",
+      "evidence_key": "work-orders/WO-078/receipt",
+      "initial_status": "unassessed"
+    },
+    {
+      "id": "WO-079",
+      "section": "08 \u00b7 Reconcile the timeline schema",
+      "source_inputs": "RFC \u00a7\u00a73, 6.3; restored DB, eight-table proposal and working schema",
+      "depends_on": [
+        "WO-076",
+        "WO-077",
+        "WO-078",
+        "WO-019",
+        "WO-020"
+      ],
+      "action": "Route the needed production change through existing Boot Step 6, or attest that the exact adopted migration is already present.",
+      "acceptance": "Authorized owner receipt, current catalog, counts and tested restore point agree.",
+      "evidence_key": "work-orders/WO-079/receipt",
+      "initial_status": "unassessed"
+    },
+    {
+      "id": "WO-080",
+      "section": "08 \u00b7 Reconcile the timeline schema",
+      "source_inputs": "RFC \u00a7\u00a73, 6.3; restored DB, eight-table proposal and working schema",
+      "depends_on": [
+        "WO-079"
+      ],
+      "action": "Publish timeline schema version and reader compatibility to Step 8.",
+      "acceptance": "A reader resolves a historical assertion to bytes without fetching from a newer source version.",
+      "evidence_key": "work-orders/WO-080/receipt",
+      "initial_status": "unassessed"
+    },
+    {
+      "id": "WO-081",
+      "section": "09 \u00b7 Build and replay the full hypertimeline",
+      "source_inputs": "RFC \u00a7\u00a73, 6.4; Step 8, OUROBOROS and February-forward matrix",
+      "depends_on": [
+        "WO-034",
+        "WO-080"
+      ],
+      "action": "Freeze input manifests, extractor versions, config and source watermarks for build one.",
+      "acceptance": "The build ID identifies every input and reproducibly resolves its manifest.",
+      "evidence_key": "work-orders/WO-081/receipt",
+      "initial_status": "unassessed"
+    },
+    {
+      "id": "WO-082",
+      "section": "09 \u00b7 Build and replay the full hypertimeline",
+      "source_inputs": "RFC \u00a7\u00a73, 6.4; Step 8, OUROBOROS and February-forward matrix",
+      "depends_on": [
+        "WO-081"
+      ],
+      "action": "Schedule single-survivor and export-only objects before replicated sources.",
+      "acceptance": "Queue order places the 356-row witness set and known sole copies in the first eligible wave.",
+      "evidence_key": "work-orders/WO-082/receipt",
+      "initial_status": "unassessed"
+    },
+    {
+      "id": "WO-083",
+      "section": "09 \u00b7 Build and replay the full hypertimeline",
+      "source_inputs": "RFC \u00a7\u00a73, 6.4; Step 8, OUROBOROS and February-forward matrix",
+      "depends_on": [
+        "WO-081"
+      ],
+      "action": "Emit separately identified source events from all accessible records, including undated items.",
+      "acceptance": "Every parsed unit maps to source event IDs or a typed exclusion.",
+      "evidence_key": "work-orders/WO-083/receipt",
+      "initial_status": "unassessed"
+    },
+    {
+      "id": "WO-084",
+      "section": "09 \u00b7 Build and replay the full hypertimeline",
+      "source_inputs": "RFC \u00a7\u00a73, 6.4; Step 8, OUROBOROS and February-forward matrix",
+      "depends_on": [
+        "WO-083"
+      ],
+      "action": "Derive assertions and evidence edges from events using versioned deterministic rules.",
+      "acceptance": "Every derived claim resolves to a source span and rule version.",
+      "evidence_key": "work-orders/WO-084/receipt",
+      "initial_status": "unassessed"
+    },
+    {
+      "id": "WO-085",
+      "section": "09 \u00b7 Build and replay the full hypertimeline",
+      "source_inputs": "RFC \u00a7\u00a73, 6.4; Step 8, OUROBOROS and February-forward matrix",
+      "depends_on": [
+        "WO-084"
+      ],
+      "action": "Represent mutually inconsistent claims with source verdict and validity interval intact.",
+      "acceptance": "Two contradictory owners both appear in a known conflict fixture.",
+      "evidence_key": "work-orders/WO-085/receipt",
+      "initial_status": "unassessed"
+    },
+    {
+      "id": "WO-086",
+      "section": "09 \u00b7 Build and replay the full hypertimeline",
+      "source_inputs": "RFC \u00a7\u00a73, 6.4; Step 8, OUROBOROS and February-forward matrix",
+      "depends_on": [
+        "WO-084"
+      ],
+      "action": "Append supersession records for later corrections.",
+      "acceptance": "Before/after as-of queries return the applicable revisions and retain both originals.",
+      "evidence_key": "work-orders/WO-086/receipt",
+      "initial_status": "unassessed"
+    },
+    {
+      "id": "WO-087",
+      "section": "09 \u00b7 Build and replay the full hypertimeline",
+      "source_inputs": "RFC \u00a7\u00a73, 6.4; Step 8, OUROBOROS and February-forward matrix",
+      "depends_on": [
+        "WO-083"
+      ],
+      "action": "Record exact duplicates and candidate near duplicates independently.",
+      "acceptance": "Duplicate ingestion leaves logical event counts stable while two source occurrences remain visible.",
+      "evidence_key": "work-orders/WO-087/receipt",
+      "initial_status": "unassessed"
+    },
+    {
+      "id": "WO-088",
+      "section": "09 \u00b7 Build and replay the full hypertimeline",
+      "source_inputs": "RFC \u00a7\u00a73, 6.4; Step 8, OUROBOROS and February-forward matrix",
+      "depends_on": [
+        "WO-081"
+      ],
+      "action": "Implement resumable batch cursors and atomic commit of output plus progress.",
+      "acceptance": "Failure before and after commit produces the same final logical manifest as one uninterrupted run.",
+      "evidence_key": "work-orders/WO-088/receipt",
+      "initial_status": "unassessed"
+    },
+    {
+      "id": "WO-089",
+      "section": "09 \u00b7 Build and replay the full hypertimeline",
+      "source_inputs": "RFC \u00a7\u00a73, 6.4; Step 8, OUROBOROS and February-forward matrix",
+      "depends_on": [
+        "WO-082",
+        "WO-083",
+        "WO-084",
+        "WO-085",
+        "WO-086",
+        "WO-087",
+        "WO-088",
+        "WO-069"
+      ],
+      "action": "Run all recovery waves against the pinned corpus and reconcile every source-month row.",
+      "acceptance": "Counts balance per row; incomplete or inaccessible rows stay open.",
+      "evidence_key": "work-orders/WO-089/receipt",
+      "initial_status": "unassessed"
+    },
+    {
+      "id": "WO-090",
+      "section": "09 \u00b7 Build and replay the full hypertimeline",
+      "source_inputs": "RFC \u00a7\u00a73, 6.4; Step 8, OUROBOROS and February-forward matrix",
+      "depends_on": [
+        "WO-089"
+      ],
+      "action": "Replay the frozen build from an empty staging destination and compare sorted logical digests.",
+      "acceptance": "Every difference is explained by recorded nondeterministic metadata or opened as a defect.",
+      "evidence_key": "work-orders/WO-090/receipt",
+      "initial_status": "unassessed"
+    },
+    {
+      "id": "WO-091",
+      "section": "10 \u00b7 Make recovery searchable offline",
+      "source_inputs": "RFC \u00a7\u00a73\u20134; frozen timeline, source access labels and E14 constraints",
+      "depends_on": [
+        "WO-083"
+      ],
+      "action": "Build exact lookup indexes on native ID, occurrence ID, content digest and original path.",
+      "acceptance": "Five scheduler paths and digests resolve to their source bytes.",
+      "evidence_key": "work-orders/WO-091/receipt",
+      "initial_status": "unassessed"
+    },
+    {
+      "id": "WO-092",
+      "section": "10 \u00b7 Make recovery searchable offline",
+      "source_inputs": "RFC \u00a7\u00a73\u20134; frozen timeline, source access labels and E14 constraints",
+      "depends_on": [
+        "WO-083"
+      ],
+      "action": "Build FTS over eligible text, code, OCR and transcript derivatives using versioned chunk rules.",
+      "acceptance": "Offsets resolve to the retained input and no chunk crosses an access boundary.",
+      "evidence_key": "work-orders/WO-092/receipt",
+      "initial_status": "unassessed"
+    },
+    {
+      "id": "WO-093",
+      "section": "10 \u00b7 Make recovery searchable offline",
+      "source_inputs": "RFC \u00a7\u00a73\u20134; frozen timeline, source access labels and E14 constraints",
+      "depends_on": [
+        "WO-066"
+      ],
+      "action": "Produce local OCR/transcription for eligible non-text media with source timestamps or regions.",
+      "acceptance": "Each derived segment has tool/version and original media locator; failures retain raw media.",
+      "evidence_key": "work-orders/WO-093/receipt",
+      "initial_status": "unassessed"
+    },
+    {
+      "id": "WO-094",
+      "section": "10 \u00b7 Make recovery searchable offline",
+      "source_inputs": "RFC \u00a7\u00a73\u20134; frozen timeline, source access labels and E14 constraints",
+      "depends_on": [
+        "WO-092",
+        "WO-093"
+      ],
+      "action": "Reconcile text, media-derived text and unsupported binaries against the search index.",
+      "acceptance": "Each item has an explicit exact-only, full-text, derived-text or failed disposition.",
+      "evidence_key": "work-orders/WO-094/receipt",
+      "initial_status": "unassessed"
+    },
+    {
+      "id": "WO-095",
+      "section": "10 \u00b7 Make recovery searchable offline",
+      "source_inputs": "RFC \u00a7\u00a73\u20134; frozen timeline, source access labels and E14 constraints",
+      "depends_on": [
+        "WO-092",
+        "WO-036"
+      ],
+      "action": "Define embedding eligibility and locality per content and access class.",
+      "acceptance": "A restricted fixture cannot enter an unapproved external processing queue.",
+      "evidence_key": "work-orders/WO-095/receipt",
+      "initial_status": "unassessed"
+    },
+    {
+      "id": "WO-096",
+      "section": "10 \u00b7 Make recovery searchable offline",
+      "source_inputs": "RFC \u00a7\u00a73\u20134; frozen timeline, source access labels and E14 constraints",
+      "depends_on": [
+        "WO-095"
+      ],
+      "action": "Pin embedding model, dimensions, normalization and chunker; key reuse by all four plus input hash.",
+      "acceptance": "An exact duplicate reuses one vector; changed parameters produce a separate vector version.",
+      "evidence_key": "work-orders/WO-096/receipt",
+      "initial_status": "unassessed"
+    },
+    {
+      "id": "WO-097",
+      "section": "10 \u00b7 Make recovery searchable offline",
+      "source_inputs": "RFC \u00a7\u00a73\u20134; frozen timeline, source access labels and E14 constraints",
+      "depends_on": [
+        "WO-095",
+        "WO-007"
+      ],
+      "action": "Implement the campaign-wide USD 250 ceiling across workers, retries and unresolved charges.",
+      "acceptance": "Concurrent fixture reservations cannot exceed remaining funds; reruns reuse settled expenses.",
+      "evidence_key": "work-orders/WO-097/receipt",
+      "initial_status": "unassessed"
+    },
+    {
+      "id": "WO-098",
+      "section": "10 \u00b7 Make recovery searchable offline",
+      "source_inputs": "RFC \u00a7\u00a73\u20134; frozen timeline, source access labels and E14 constraints",
+      "depends_on": [
+        "WO-096",
+        "WO-097"
+      ],
+      "action": "Embed all eligible inputs with local processing as default and bounded resumable batches.",
+      "acceptance": "Vector counts reconcile to unique eligible inputs, duplicates, failures and pending reservations.",
+      "evidence_key": "work-orders/WO-098/receipt",
+      "initial_status": "unassessed"
+    },
+    {
+      "id": "WO-099",
+      "section": "10 \u00b7 Make recovery searchable offline",
+      "source_inputs": "RFC \u00a7\u00a73\u20134; frozen timeline, source access labels and E14 constraints",
+      "depends_on": [
+        "WO-091",
+        "WO-092",
+        "WO-098"
+      ],
+      "action": "Build an offline query snapshot and run exact, phrase and semantic probes with networking disabled.",
+      "acceptance": "Save per-mode hits, rank, latency and evidence locator on target or declared substitute hardware.",
+      "evidence_key": "work-orders/WO-099/receipt",
+      "initial_status": "unassessed"
+    },
+    {
+      "id": "WO-100",
+      "section": "10 \u00b7 Make recovery searchable offline",
+      "source_inputs": "RFC \u00a7\u00a73\u20134; frozen timeline, source access labels and E14 constraints",
+      "depends_on": [
+        "WO-089",
+        "WO-094",
+        "WO-098",
+        "WO-099"
+      ],
+      "action": "Report recall@10, top-1, stale-first and source recovery separately by month and access class.",
+      "acceptance": "Publish query set, denominators, misses and baseline comparison; missing benchmarks are explicitly unmeasured.",
+      "evidence_key": "work-orders/WO-100/receipt",
+      "initial_status": "unassessed"
+    },
+    {
+      "id": "WO-101",
+      "section": "11 \u00b7 Build the cross-plane identity map",
+      "source_inputs": "RFC \u00a74; Step 4 registry, federation contract and typed-traits-v1",
+      "depends_on": [
+        "WO-003",
+        "WO-006"
+      ],
+      "action": "Resolve all seven plane identities and authoritative sources by domain.",
+      "acceptance": "Matrix identifies owners for code, execution, embeddings, deployment, watch config and history.",
+      "evidence_key": "work-orders/WO-101/receipt",
+      "initial_status": "unassessed"
+    },
+    {
+      "id": "WO-102",
+      "section": "11 \u00b7 Build the cross-plane identity map",
+      "source_inputs": "RFC \u00a74; Step 4 registry, federation contract and typed-traits-v1",
+      "depends_on": [
+        "WO-101"
+      ],
+      "action": "Enumerate the documented 29 ID schemes and any subsequent additions.",
+      "acceptance": "Each has namespace, stability rule, example and owner; extras are versioned additions.",
+      "evidence_key": "work-orders/WO-102/receipt",
+      "initial_status": "unassessed"
+    },
+    {
+      "id": "WO-103",
+      "section": "11 \u00b7 Build the cross-plane identity map",
+      "source_inputs": "RFC \u00a74; Step 4 registry, federation contract and typed-traits-v1",
+      "depends_on": [
+        "WO-102"
+      ],
+      "action": "Import existing cross-references with their actual source and evidence.",
+      "acceptance": "Initial import is reproducible and distinguishes asserted matches from verified identity.",
+      "evidence_key": "work-orders/WO-103/receipt",
+      "initial_status": "unassessed"
+    },
+    {
+      "id": "WO-104",
+      "section": "11 \u00b7 Build the cross-plane identity map",
+      "source_inputs": "RFC \u00a74; Step 4 registry, federation contract and typed-traits-v1",
+      "depends_on": [
+        "WO-102"
+      ],
+      "action": "Qualify factory unit IDs by job and resolve ledger entries by content plus occurrence.",
+      "acceptance": "Duplicate unit names and repeated ledger sequence numbers cannot merge distinct records.",
+      "evidence_key": "work-orders/WO-104/receipt",
+      "initial_status": "unassessed"
+    },
+    {
+      "id": "WO-105",
+      "section": "11 \u00b7 Build the cross-plane identity map",
+      "source_inputs": "RFC \u00a74; Step 4 registry, federation contract and typed-traits-v1",
+      "depends_on": [
+        "WO-103"
+      ],
+      "action": "Map stable logical identity separately from immutable revisions and content hashes.",
+      "acceptance": "Renamed, modified and copied items yield the expected three distinct relationships.",
+      "evidence_key": "work-orders/WO-105/receipt",
+      "initial_status": "unassessed"
+    },
+    {
+      "id": "WO-106",
+      "section": "11 \u00b7 Build the cross-plane identity map",
+      "source_inputs": "RFC \u00a74; Step 4 registry, federation contract and typed-traits-v1",
+      "depends_on": [
+        "WO-103"
+      ],
+      "action": "Map source epistemic vocabularies without discarding raw values.",
+      "acceptance": "Claimed, unknown, disproven and missing verdicts round-trip independently.",
+      "evidence_key": "work-orders/WO-106/receipt",
+      "initial_status": "unassessed"
+    },
+    {
+      "id": "WO-107",
+      "section": "11 \u00b7 Build the cross-plane identity map",
+      "source_inputs": "RFC \u00a74; Step 4 registry, federation contract and typed-traits-v1",
+      "depends_on": [
+        "WO-105"
+      ],
+      "action": "Split ambiguous names into candidates using Diogenes architecture/mirror/kernels and ODIN variants.",
+      "acceptance": "Name-only search returns distinct entities and evidence for each proposed equivalence.",
+      "evidence_key": "work-orders/WO-107/receipt",
+      "initial_status": "unassessed"
+    },
+    {
+      "id": "WO-108",
+      "section": "11 \u00b7 Build the cross-plane identity map",
+      "source_inputs": "RFC \u00a74; Step 4 registry, federation contract and typed-traits-v1",
+      "depends_on": [
+        "WO-105",
+        "WO-106"
+      ],
+      "action": "Add typed provenance, validity, supersession and access references to crosswalk edges.",
+      "acceptance": "As-of and restricted queries return the correct edge set on a historical fixture.",
+      "evidence_key": "work-orders/WO-108/receipt",
+      "initial_status": "unassessed"
+    },
+    {
+      "id": "WO-109",
+      "section": "11 \u00b7 Build the cross-plane identity map",
+      "source_inputs": "RFC \u00a74; Step 4 registry, federation contract and typed-traits-v1",
+      "depends_on": [
+        "WO-104",
+        "WO-107",
+        "WO-108"
+      ],
+      "action": "Detect dangling endpoints, cyclic equivalence and incompatible identity merges.",
+      "acceptance": "Produce an exception row for every invalid edge, with no silent discard.",
+      "evidence_key": "work-orders/WO-109/receipt",
+      "initial_status": "unassessed"
+    },
+    {
+      "id": "WO-110",
+      "section": "11 \u00b7 Build the cross-plane identity map",
+      "source_inputs": "RFC \u00a74; Step 4 registry, federation contract and typed-traits-v1",
+      "depends_on": [
+        "WO-109"
+      ],
+      "action": "Rebuild the crosswalk on a fresh copy using the same inputs.",
+      "acceptance": "Node/edge digests and the unresolved ambiguity set match the first build.",
+      "evidence_key": "work-orders/WO-110/receipt",
+      "initial_status": "unassessed"
+    },
+    {
+      "id": "WO-111",
+      "section": "12 \u00b7 Register composable capabilities",
+      "source_inputs": "RFC \u00a74; organelle registry, ToolOrganelle, existing MCP catalogs",
+      "depends_on": [
+        "WO-101"
+      ],
+      "action": "Enumerate actual organelles, native tools, registered MCP tools and public catalog entries.",
+      "acceptance": "Declared, discovered and runtime-tested counts appear separately per server.",
+      "evidence_key": "work-orders/WO-111/receipt",
+      "initial_status": "unassessed"
+    },
+    {
+      "id": "WO-112",
+      "section": "12 \u00b7 Register composable capabilities",
+      "source_inputs": "RFC \u00a74; organelle registry, ToolOrganelle, existing MCP catalogs",
+      "depends_on": [
+        "WO-111"
+      ],
+      "action": "Assign stable capability IDs and immutable contract revisions using existing estate conventions.",
+      "acceptance": "Two implementations of the same contract can share an ID with distinct bindings.",
+      "evidence_key": "work-orders/WO-112/receipt",
+      "initial_status": "unassessed"
+    },
+    {
+      "id": "WO-113",
+      "section": "12 \u00b7 Register composable capabilities",
+      "source_inputs": "RFC \u00a74; organelle registry, ToolOrganelle, existing MCP catalogs",
+      "depends_on": [
+        "WO-112"
+      ],
+      "action": "Record input/output schema references and canonical examples for every callable binding.",
+      "acceptance": "Every admitted binding validates examples; missing schema receives an explicit gap.",
+      "evidence_key": "work-orders/WO-113/receipt",
+      "initial_status": "unassessed"
+    },
+    {
+      "id": "WO-114",
+      "section": "12 \u00b7 Register composable capabilities",
+      "source_inputs": "RFC \u00a74; organelle registry, ToolOrganelle, existing MCP catalogs",
+      "depends_on": [
+        "WO-112"
+      ],
+      "action": "Record preconditions, side effects, cost, retry and typed failure behavior.",
+      "acceptance": "Pure read, staged write and external side effect each have a verified classification example.",
+      "evidence_key": "work-orders/WO-114/receipt",
+      "initial_status": "unassessed"
+    },
+    {
+      "id": "WO-115",
+      "section": "12 \u00b7 Register composable capabilities",
+      "source_inputs": "RFC \u00a74; organelle registry, ToolOrganelle, existing MCP catalogs",
+      "depends_on": [
+        "WO-112"
+      ],
+      "action": "Bind builds to platform, entry point, server identity and last verification receipt.",
+      "acceptance": "A build-only APK and a runtime-proven binding appear with different statuses.",
+      "evidence_key": "work-orders/WO-115/receipt",
+      "initial_status": "unassessed"
+    },
+    {
+      "id": "WO-116",
+      "section": "12 \u00b7 Register composable capabilities",
+      "source_inputs": "RFC \u00a74; organelle registry, ToolOrganelle, existing MCP catalogs",
+      "depends_on": [
+        "WO-113",
+        "WO-114"
+      ],
+      "action": "Encode compatibility checks for types, versions, units, coordinate systems and access labels.",
+      "acceptance": "Mismatched units and disallowed data flow each prevent plan acceptance.",
+      "evidence_key": "work-orders/WO-116/receipt",
+      "initial_status": "unassessed"
+    },
+    {
+      "id": "WO-117",
+      "section": "12 \u00b7 Register composable capabilities",
+      "source_inputs": "RFC \u00a74; organelle registry, ToolOrganelle, existing MCP catalogs",
+      "depends_on": [
+        "WO-115"
+      ],
+      "action": "Link precise manual sections, source evidence and troubleshooting anchors to capability revisions.",
+      "acceptance": "Each flagship binding resolves its own versioned section even after a manual update.",
+      "evidence_key": "work-orders/WO-117/receipt",
+      "initial_status": "unassessed"
+    },
+    {
+      "id": "WO-118",
+      "section": "12 \u00b7 Register composable capabilities",
+      "source_inputs": "RFC \u00a74; organelle registry, ToolOrganelle, existing MCP catalogs",
+      "depends_on": [
+        "WO-116",
+        "WO-117"
+      ],
+      "action": "Define composition edges with pinned ports, prerequisites, cancellation and partial-effect behavior.",
+      "acceptance": "One three-step recipe validates; replacing an input with an incompatible revision is refused.",
+      "evidence_key": "work-orders/WO-118/receipt",
+      "initial_status": "unassessed"
+    },
+    {
+      "id": "WO-119",
+      "section": "12 \u00b7 Register composable capabilities",
+      "source_inputs": "RFC \u00a74; organelle registry, ToolOrganelle, existing MCP catalogs",
+      "depends_on": [
+        "WO-118"
+      ],
+      "action": "Encode Noter \u2192 Forthwheel place lookup \u2192 Document Forge with a private note fixture.",
+      "acceptance": "Output inherits the note restriction and publishing requires its own T10 transition.",
+      "evidence_key": "work-orders/WO-119/receipt",
+      "initial_status": "unassessed"
+    },
+    {
+      "id": "WO-120",
+      "section": "12 \u00b7 Register composable capabilities",
+      "source_inputs": "RFC \u00a74; organelle registry, ToolOrganelle, existing MCP catalogs",
+      "depends_on": [
+        "WO-110",
+        "WO-115",
+        "WO-117",
+        "WO-118",
+        "WO-119"
+      ],
+      "action": "Publish a rebuildable, versioned private capability graph projection.",
+      "acceptance": "Fresh rebuild yields matching sorted records; unknown and declared-only bindings retain those labels.",
+      "evidence_key": "work-orders/WO-120/receipt",
+      "initial_status": "unassessed"
+    },
+    {
+      "id": "WO-121",
+      "section": "13 \u00b7 Deliver human and machine navigation",
+      "source_inputs": "RFC \u00a74 and \u00a76 performance proposal; private graph",
+      "depends_on": [
+        "WO-120"
+      ],
+      "action": "Implement exact lookup by capability ID, source ID, path and revision.",
+      "acceptance": "A pinned query still resolves after a newer revision becomes current.",
+      "evidence_key": "work-orders/WO-121/receipt",
+      "initial_status": "unassessed"
+    },
+    {
+      "id": "WO-122",
+      "section": "13 \u00b7 Deliver human and machine navigation",
+      "source_inputs": "RFC \u00a74 and \u00a76 performance proposal; private graph",
+      "depends_on": [
+        "WO-120"
+      ],
+      "action": "Index aliases, verbs, object types, manual headings and domain tags.",
+      "acceptance": "Queries for GEE OKAY and shift overlap return the documented scheduler candidates.",
+      "evidence_key": "work-orders/WO-122/receipt",
+      "initial_status": "unassessed"
+    },
+    {
+      "id": "WO-123",
+      "section": "13 \u00b7 Deliver human and machine navigation",
+      "source_inputs": "RFC \u00a74 and \u00a76 performance proposal; private graph",
+      "depends_on": [
+        "WO-120"
+      ],
+      "action": "Implement bounded graph traversal with depth, page size and revision-bound cursors.",
+      "acceptance": "Pagination returns each authorized neighbor once and rejects a cursor from another revision.",
+      "evidence_key": "work-orders/WO-123/receipt",
+      "initial_status": "unassessed"
+    },
+    {
+      "id": "WO-124",
+      "section": "13 \u00b7 Deliver human and machine navigation",
+      "source_inputs": "RFC \u00a74 and \u00a76 performance proposal; private graph",
+      "depends_on": [
+        "WO-120"
+      ],
+      "action": "Apply visibility filtering before ranking, counts, cache lookup and snippet generation.",
+      "acceptance": "Two principals receive only allowed edges, counts and snippets; warming one cache cannot expose the other\u2019s data.",
+      "evidence_key": "work-orders/WO-124/receipt",
+      "initial_status": "unassessed"
+    },
+    {
+      "id": "WO-125",
+      "section": "13 \u00b7 Deliver human and machine navigation",
+      "source_inputs": "RFC \u00a74 and \u00a76 performance proposal; private graph",
+      "depends_on": [
+        "WO-121",
+        "WO-122",
+        "WO-123",
+        "WO-124"
+      ],
+      "action": "Expose discovery, description and evidence reads via the private MCP service.",
+      "acceptance": "An MCP client resolves one capability and its allowed manual section by stable ID.",
+      "evidence_key": "work-orders/WO-125/receipt",
+      "initial_status": "unassessed"
+    },
+    {
+      "id": "WO-126",
+      "section": "13 \u00b7 Deliver human and machine navigation",
+      "source_inputs": "RFC \u00a74 and \u00a76 performance proposal; private graph",
+      "depends_on": [
+        "WO-125"
+      ],
+      "action": "Drive the human browser/CLI view from those same private MCP calls.",
+      "acceptance": "Machine and human clients under the same identity return identical candidate IDs at the same revision.",
+      "evidence_key": "work-orders/WO-126/receipt",
+      "initial_status": "unassessed"
+    },
+    {
+      "id": "WO-127",
+      "section": "13 \u00b7 Deliver human and machine navigation",
+      "source_inputs": "RFC \u00a74 and \u00a76 performance proposal; private graph",
+      "depends_on": [
+        "WO-126"
+      ],
+      "action": "Show effects, required scope, runtime evidence age, implementation and manual link on a capability card.",
+      "acceptance": "New operator can distinguish declared, built and runnable scheduler bindings from the card.",
+      "evidence_key": "work-orders/WO-127/receipt",
+      "initial_status": "unassessed"
+    },
+    {
+      "id": "WO-128",
+      "section": "13 \u00b7 Deliver human and machine navigation",
+      "source_inputs": "RFC \u00a74 and \u00a76 performance proposal; private graph",
+      "depends_on": [
+        "WO-125"
+      ],
+      "action": "Materialize the composed Noter/Forthwheel/Document Forge manual view.",
+      "acceptance": "Selected section IDs resolve to the three correct manual revisions in workflow order.",
+      "evidence_key": "work-orders/WO-128/receipt",
+      "initial_status": "unassessed"
+    },
+    {
+      "id": "WO-129",
+      "section": "13 \u00b7 Deliver human and machine navigation",
+      "source_inputs": "RFC \u00a74 and \u00a76 performance proposal; private graph",
+      "depends_on": [
+        "WO-126",
+        "WO-127"
+      ],
+      "action": "Measure the ten representative discovery workflows on the E14 or label a substitute measurement.",
+      "acceptance": "Record cold/warm samples, p95, device, graph size and page size against 200 ms lookup and one-second three-step plan targets.",
+      "evidence_key": "work-orders/WO-129/receipt",
+      "initial_status": "unassessed"
+    },
+    {
+      "id": "WO-130",
+      "section": "13 \u00b7 Deliver human and machine navigation",
+      "source_inputs": "RFC \u00a74 and \u00a76 performance proposal; private graph",
+      "depends_on": [
+        "WO-126",
+        "WO-127",
+        "WO-128"
+      ],
+      "action": "Run a cold-operator drill with the two-minute discovery target.",
+      "acceptance": "A first-time operator locates an implementation, evidence and manual; record elapsed time, wrong turns and observed result.",
+      "evidence_key": "work-orders/WO-130/receipt",
+      "initial_status": "unassessed"
+    },
+    {
+      "id": "WO-131",
+      "section": "14 \u00b7 Establish private MCP authority",
+      "source_inputs": "RFC \u00a75; T1\u2013T28 matrix, governor, public MCP starter and trust roots",
+      "depends_on": [
+        "WO-005",
+        "WO-111"
+      ],
+      "action": "Inventory public versus private MCP server bindings and their data sources.",
+      "acceptance": "Public starter\u2019s four intended read-only tools map only to a publishable catalog.",
+      "evidence_key": "work-orders/WO-131/receipt",
+      "initial_status": "unassessed"
+    },
+    {
+      "id": "WO-132",
+      "section": "14 \u00b7 Establish private MCP authority",
+      "source_inputs": "RFC \u00a75; T1\u2013T28 matrix, governor, public MCP starter and trust roots",
+      "depends_on": [
+        "WO-131"
+      ],
+      "action": "Give public and private services distinct service identities and storage access.",
+      "acceptance": "Public service identity cannot read a private fixture or issue a private dispatch.",
+      "evidence_key": "work-orders/WO-132/receipt",
+      "initial_status": "unassessed"
+    },
+    {
+      "id": "WO-133",
+      "section": "14 \u00b7 Establish private MCP authority",
+      "source_inputs": "RFC \u00a75; T1\u2013T28 matrix, governor, public MCP starter and trust roots",
+      "depends_on": [
+        "WO-005",
+        "WO-101"
+      ],
+      "action": "Translate existing transition rules into versioned governor policy records.",
+      "acceptance": "Every T1\u2013T28 entry matches its documented role assignments; unresolved policy forks have owners.",
+      "evidence_key": "work-orders/WO-133/receipt",
+      "initial_status": "unassessed"
+    },
+    {
+      "id": "WO-134",
+      "section": "14 \u00b7 Establish private MCP authority",
+      "source_inputs": "RFC \u00a75; T1\u2013T28 matrix, governor, public MCP starter and trust roots",
+      "depends_on": [
+        "WO-133"
+      ],
+      "action": "Bind protected remote MCP requests to the client principal and intended server audience.",
+      "acceptance": "Valid identity succeeds; expired and wrong-audience inputs return typed refusals.",
+      "evidence_key": "work-orders/WO-134/receipt",
+      "initial_status": "unassessed"
+    },
+    {
+      "id": "WO-135",
+      "section": "14 \u00b7 Establish private MCP authority",
+      "source_inputs": "RFC \u00a75; T1\u2013T28 matrix, governor, public MCP starter and trust roots",
+      "depends_on": [
+        "WO-133"
+      ],
+      "action": "Bind local MCP sessions to OS principal and scoped worker identity.",
+      "acceptance": "Two local principals receive distinct permissions over the same fixture resource.",
+      "evidence_key": "work-orders/WO-135/receipt",
+      "initial_status": "unassessed"
+    },
+    {
+      "id": "WO-136",
+      "section": "14 \u00b7 Establish private MCP authority",
+      "source_inputs": "RFC \u00a75; T1\u2013T28 matrix, governor, public MCP starter and trust roots",
+      "depends_on": [
+        "WO-134",
+        "WO-135"
+      ],
+      "action": "Separate downstream service credentials from inbound client credentials.",
+      "acceptance": "Adapter accepts only its intended credential; receipt and logs contain references without bearer values.",
+      "evidence_key": "work-orders/WO-136/receipt",
+      "initial_status": "unassessed"
+    },
+    {
+      "id": "WO-137",
+      "section": "14 \u00b7 Establish private MCP authority",
+      "source_inputs": "RFC \u00a75; T1\u2013T28 matrix, governor, public MCP starter and trust roots",
+      "depends_on": [
+        "WO-133"
+      ],
+      "action": "Define leases over subject, audience, verb, object, plan digest, expiry, budget and replay identity.",
+      "acceptance": "Serialized lease fixture round-trips each binding and rejects a mismatched object.",
+      "evidence_key": "work-orders/WO-137/receipt",
+      "initial_status": "unassessed"
+    },
+    {
+      "id": "WO-138",
+      "section": "14 \u00b7 Establish private MCP authority",
+      "source_inputs": "RFC \u00a75; T1\u2013T28 matrix, governor, public MCP starter and trust roots",
+      "depends_on": [
+        "WO-137"
+      ],
+      "action": "Restrict issuance to the governor or designated issuer and enforce attenuation.",
+      "acceptance": "Worker cannot mint or widen its grant; narrower delegation works only where policy permits.",
+      "evidence_key": "work-orders/WO-138/receipt",
+      "initial_status": "unassessed"
+    },
+    {
+      "id": "WO-139",
+      "section": "14 \u00b7 Establish private MCP authority",
+      "source_inputs": "RFC \u00a75; T1\u2013T28 matrix, governor, public MCP starter and trust roots",
+      "depends_on": [
+        "WO-137"
+      ],
+      "action": "Implement cancellation/revocation checks with policy revision and defined revocation freshness.",
+      "acceptance": "A revoked grant and stale policy revision fail at the documented enforcement point.",
+      "evidence_key": "work-orders/WO-139/receipt",
+      "initial_status": "unassessed"
+    },
+    {
+      "id": "WO-140",
+      "section": "14 \u00b7 Establish private MCP authority",
+      "source_inputs": "RFC \u00a75; T1\u2013T28 matrix, governor, public MCP starter and trust roots",
+      "depends_on": [
+        "WO-132",
+        "WO-134",
+        "WO-135",
+        "WO-136",
+        "WO-138",
+        "WO-139"
+      ],
+      "action": "Trace one allowed and one refused call through client, governor, worker and resource owner.",
+      "acceptance": "Receipts show decision, downstream identity and observed effect or refusal at each boundary.",
+      "evidence_key": "work-orders/WO-140/receipt",
+      "initial_status": "unassessed"
+    },
+    {
+      "id": "WO-141",
+      "section": "15 \u00b7 Execute and verify one real composition",
+      "source_inputs": "RFC \u00a7\u00a75\u20136.5; private MCP service, authority matrix and existing ledger envelope",
+      "depends_on": [
+        "WO-125",
+        "WO-137"
+      ],
+      "action": "Implement a plan request returning pinned contracts, inputs, effect classes, required grants and estimated cost.",
+      "acceptance": "No resource mutation occurs while planning; identical frozen inputs produce the same logical plan.",
+      "evidence_key": "work-orders/WO-141/receipt",
+      "initial_status": "unassessed"
+    },
+    {
+      "id": "WO-142",
+      "section": "15 \u00b7 Execute and verify one real composition",
+      "source_inputs": "RFC \u00a7\u00a75\u20136.5; private MCP service, authority matrix and existing ledger envelope",
+      "depends_on": [
+        "WO-141",
+        "WO-139"
+      ],
+      "action": "Implement submission with dispatch-time policy, resource revision and budget revalidation.",
+      "acceptance": "Changing policy or input revision after planning triggers a documented refusal or replan.",
+      "evidence_key": "work-orders/WO-142/receipt",
+      "initial_status": "unassessed"
+    },
+    {
+      "id": "WO-143",
+      "section": "15 \u00b7 Execute and verify one real composition",
+      "source_inputs": "RFC \u00a7\u00a75\u20136.5; private MCP service, authority matrix and existing ledger envelope",
+      "depends_on": [
+        "WO-142"
+      ],
+      "action": "Journal accepted intent before dispatch using the existing durable receipt/event path.",
+      "acceptance": "Restart after intent persistence recovers the job by the same operation ID.",
+      "evidence_key": "work-orders/WO-143/receipt",
+      "initial_status": "unassessed"
+    },
+    {
+      "id": "WO-144",
+      "section": "15 \u00b7 Execute and verify one real composition",
+      "source_inputs": "RFC \u00a7\u00a75\u20136.5; private MCP service, authority matrix and existing ledger envelope",
+      "depends_on": [
+        "WO-143"
+      ],
+      "action": "Commit a local write and its outbox record atomically.",
+      "acceptance": "Forced failure around commit yields both records or neither.",
+      "evidence_key": "work-orders/WO-144/receipt",
+      "initial_status": "unassessed"
+    },
+    {
+      "id": "WO-145",
+      "section": "15 \u00b7 Execute and verify one real composition",
+      "source_inputs": "RFC \u00a7\u00a75\u20136.5; private MCP service, authority matrix and existing ledger envelope",
+      "depends_on": [
+        "WO-143"
+      ],
+      "action": "Assign provider idempotency keys or a reconciliation strategy to external-effect adapters.",
+      "acceptance": "Timeout fixture becomes indeterminate until provider readback settles it; a second effect is never produced.",
+      "evidence_key": "work-orders/WO-145/receipt",
+      "initial_status": "unassessed"
+    },
+    {
+      "id": "WO-146",
+      "section": "15 \u00b7 Execute and verify one real composition",
+      "source_inputs": "RFC \u00a7\u00a75\u20136.5; private MCP service, authority matrix and existing ledger envelope",
+      "depends_on": [
+        "WO-143"
+      ],
+      "action": "Expose MCP job status, resume cursor, cancellation and terminal receipt lookup.",
+      "acceptance": "Polling is repeatable; cancellation distinguishes pending work from an already committed effect.",
+      "evidence_key": "work-orders/WO-146/receipt",
+      "initial_status": "unassessed"
+    },
+    {
+      "id": "WO-147",
+      "section": "15 \u00b7 Execute and verify one real composition",
+      "source_inputs": "RFC \u00a7\u00a75\u20136.5; private MCP service, authority matrix and existing ledger envelope",
+      "depends_on": [
+        "WO-144",
+        "WO-145"
+      ],
+      "action": "Wire independent verification to the actual destination and existing receipt envelope.",
+      "acceptance": "A worker success claim alone stays unverified; destination observation closes the fixture.",
+      "evidence_key": "work-orders/WO-147/receipt",
+      "initial_status": "unassessed"
+    },
+    {
+      "id": "WO-148",
+      "section": "15 \u00b7 Execute and verify one real composition",
+      "source_inputs": "RFC \u00a7\u00a75\u20136.5; private MCP service, authority matrix and existing ledger envelope",
+      "depends_on": [
+        "WO-051",
+        "WO-140",
+        "WO-141",
+        "WO-142",
+        "WO-144",
+        "WO-147"
+      ],
+      "action": "Run the scheduler recovery assertion through private MCP as a real bounded staged write.",
+      "acceptance": "Exactly one assertion is linked to the recovered source hash, plan, checked lease and independent receipt.",
+      "evidence_key": "work-orders/WO-148/receipt",
+      "initial_status": "unassessed"
+    },
+    {
+      "id": "WO-149",
+      "section": "15 \u00b7 Execute and verify one real composition",
+      "source_inputs": "RFC \u00a7\u00a75\u20136.5; private MCP service, authority matrix and existing ledger envelope",
+      "depends_on": [
+        "WO-148"
+      ],
+      "action": "Resubmit the same operation ID concurrently and after a simulated client timeout.",
+      "acceptance": "All responses converge on the same result and destination has one logical effect.",
+      "evidence_key": "work-orders/WO-149/receipt",
+      "initial_status": "unassessed"
+    },
+    {
+      "id": "WO-150",
+      "section": "15 \u00b7 Execute and verify one real composition",
+      "source_inputs": "RFC \u00a7\u00a75\u20136.5; private MCP service, authority matrix and existing ledger envelope",
+      "depends_on": [
+        "WO-146",
+        "WO-148",
+        "WO-149"
+      ],
+      "action": "Restart the worker between effect and acknowledgement; recover through the addressed manual.",
+      "acceptance": "A second operator obtains the settled receipt via MCP and confirms the single staged effect.",
+      "evidence_key": "work-orders/WO-150/receipt",
+      "initial_status": "unassessed"
+    },
+    {
+      "id": "WO-151",
+      "section": "16 \u00b7 Preserve offline and disconnected operation",
+      "source_inputs": "RFC \u00a75; local authority snapshots, job journal and manuals",
+      "depends_on": [
+        "WO-133"
+      ],
+      "action": "Classify each transition for offline read, explicitly leased offline effect or queued intent.",
+      "acceptance": "T1\u2013T28 matrix identifies an offline disposition and owner for every class.",
+      "evidence_key": "work-orders/WO-151/receipt",
+      "initial_status": "unassessed"
+    },
+    {
+      "id": "WO-152",
+      "section": "16 \u00b7 Preserve offline and disconnected operation",
+      "source_inputs": "RFC \u00a75; local authority snapshots, job journal and manuals",
+      "depends_on": [
+        "WO-151"
+      ],
+      "action": "Record the current policy for maximum offline authority windows and source-data freshness.",
+      "acceptance": "Sensitive effects have explicit policy; undecided cases queue until reauthorization.",
+      "evidence_key": "work-orders/WO-152/receipt",
+      "initial_status": "unassessed"
+    },
+    {
+      "id": "WO-153",
+      "section": "16 \u00b7 Preserve offline and disconnected operation",
+      "source_inputs": "RFC \u00a75; local authority snapshots, job journal and manuals",
+      "depends_on": [
+        "WO-152"
+      ],
+      "action": "Sign and version the offline policy and discovery snapshot with existing estate mechanisms.",
+      "acceptance": "Local verifier detects altered snapshot and wrong issuer before private data access.",
+      "evidence_key": "work-orders/WO-153/receipt",
+      "initial_status": "unassessed"
+    },
+    {
+      "id": "WO-154",
+      "section": "16 \u00b7 Preserve offline and disconnected operation",
+      "source_inputs": "RFC \u00a75; local authority snapshots, job journal and manuals",
+      "depends_on": [
+        "WO-135",
+        "WO-153"
+      ],
+      "action": "Exercise authorized offline navigation over the signed graph snapshot.",
+      "acceptance": "Networking disabled, local principal resolves permitted manual and evidence records with their as-of time.",
+      "evidence_key": "work-orders/WO-154/receipt",
+      "initial_status": "unassessed"
+    },
+    {
+      "id": "WO-155",
+      "section": "16 \u00b7 Preserve offline and disconnected operation",
+      "source_inputs": "RFC \u00a75; local authority snapshots, job journal and manuals",
+      "depends_on": [
+        "WO-137",
+        "WO-152"
+      ],
+      "action": "Persist replay state and validate trustworthy expiry before offline effects.",
+      "acceptance": "Restart and clock uncertainty cannot extend the fixture lease or enable duplicate effects.",
+      "evidence_key": "work-orders/WO-155/receipt",
+      "initial_status": "unassessed"
+    },
+    {
+      "id": "WO-156",
+      "section": "16 \u00b7 Preserve offline and disconnected operation",
+      "source_inputs": "RFC \u00a75; local authority snapshots, job journal and manuals",
+      "depends_on": [
+        "WO-155"
+      ],
+      "action": "Queue an intent when scope, expiry or policy freshness is insufficient.",
+      "acceptance": "Pending intent has stable ID, reason and zero committed effect.",
+      "evidence_key": "work-orders/WO-156/receipt",
+      "initial_status": "unassessed"
+    },
+    {
+      "id": "WO-157",
+      "section": "16 \u00b7 Preserve offline and disconnected operation",
+      "source_inputs": "RFC \u00a75; local authority snapshots, job journal and manuals",
+      "depends_on": [
+        "WO-156",
+        "WO-142"
+      ],
+      "action": "Reconnect and reevaluate queued intents against current policy and object revisions.",
+      "acceptance": "Valid queued intent settles once; revoked or changed intent receives an explicit outcome.",
+      "evidence_key": "work-orders/WO-157/receipt",
+      "initial_status": "unassessed"
+    },
+    {
+      "id": "WO-158",
+      "section": "16 \u00b7 Preserve offline and disconnected operation",
+      "source_inputs": "RFC \u00a75; local authority snapshots, job journal and manuals",
+      "depends_on": [
+        "WO-157"
+      ],
+      "action": "Reconcile duplicate uploads and divergent observations from two offline replicas.",
+      "acceptance": "Each observation survives with provenance; duplicate operation IDs settle once.",
+      "evidence_key": "work-orders/WO-158/receipt",
+      "initial_status": "unassessed"
+    },
+    {
+      "id": "WO-159",
+      "section": "16 \u00b7 Preserve offline and disconnected operation",
+      "source_inputs": "RFC \u00a75; local authority snapshots, job journal and manuals",
+      "depends_on": [
+        "WO-153",
+        "WO-154",
+        "WO-155",
+        "WO-158"
+      ],
+      "action": "Exercise offline reads and permitted operations on constrained hardware at measured disk and RAM limits.",
+      "acceptance": "Interrupted work resumes within recorded limits; exhaustion yields a recoverable refusal.",
+      "evidence_key": "work-orders/WO-159/receipt",
+      "initial_status": "unassessed"
+    },
+    {
+      "id": "WO-160",
+      "section": "16 \u00b7 Preserve offline and disconnected operation",
+      "source_inputs": "RFC \u00a75; local authority snapshots, job journal and manuals",
+      "depends_on": [
+        "WO-159"
+      ],
+      "action": "Publish offline recovery manual sections with revocation window and sync diagnostics.",
+      "acceptance": "Another operator follows them from stale policy through reauthorization to a verified terminal receipt.",
+      "evidence_key": "work-orders/WO-160/receipt",
+      "initial_status": "unassessed"
+    },
+    {
+      "id": "WO-161",
+      "section": "17 \u00b7 Remove secondary command paths",
+      "source_inputs": "RFC \u00a7\u00a75\u20136.6; seven planes and transition inventory",
+      "depends_on": [
+        "WO-005",
+        "WO-101"
+      ],
+      "action": "Inventory old mutation entrances including HTTP, CLI, admin UI, hooks, cron, queues and direct DB writers.",
+      "acceptance": "Cross-tab lists every observed entrance by T-class, service principal, resource and actual caller.",
+      "evidence_key": "work-orders/WO-161/receipt",
+      "initial_status": "unassessed"
+    },
+    {
+      "id": "WO-162",
+      "section": "17 \u00b7 Remove secondary command paths",
+      "source_inputs": "RFC \u00a7\u00a75\u20136.6; seven planes and transition inventory",
+      "depends_on": [
+        "WO-161",
+        "WO-019"
+      ],
+      "action": "Inventory provider tokens, service accounts and database grants capable of each transition.",
+      "acceptance": "Secret-free register links credential references to resources, owners and observed consumers.",
+      "evidence_key": "work-orders/WO-162/receipt",
+      "initial_status": "unassessed"
+    },
+    {
+      "id": "WO-163",
+      "section": "17 \u00b7 Remove secondary command paths",
+      "source_inputs": "RFC \u00a7\u00a75\u20136.6; seven planes and transition inventory",
+      "depends_on": [
+        "WO-161",
+        "WO-162"
+      ],
+      "action": "Separate OS/provider root and initial trust bootstrap from ordinary application entrances.",
+      "acceptance": "Document exceptional operations, key custody, audit destination and service restoration steps.",
+      "evidence_key": "work-orders/WO-163/receipt",
+      "initial_status": "unassessed"
+    },
+    {
+      "id": "WO-164",
+      "section": "17 \u00b7 Remove secondary command paths",
+      "source_inputs": "RFC \u00a7\u00a75\u20136.6; seven planes and transition inventory",
+      "depends_on": [
+        "WO-161"
+      ],
+      "action": "Identify existing MCP adapters and M1\u2013M10 interop work applicable to each old entrance.",
+      "acceptance": "Per-entrance binding reuses an adapter or names the exact missing interface and owning repo.",
+      "evidence_key": "work-orders/WO-164/receipt",
+      "initial_status": "unassessed"
+    },
+    {
+      "id": "WO-165",
+      "section": "17 \u00b7 Remove secondary command paths",
+      "source_inputs": "RFC \u00a7\u00a75\u20136.6; seven planes and transition inventory",
+      "depends_on": [
+        "WO-164",
+        "WO-150"
+      ],
+      "action": "Migrate UI and CLI commands on the first verified transition to invoke MCP.",
+      "acceptance": "Both clients produce independently verified receipts via the same transition binding.",
+      "evidence_key": "work-orders/WO-165/receipt",
+      "initial_status": "unassessed"
+    },
+    {
+      "id": "WO-166",
+      "section": "17 \u00b7 Remove secondary command paths",
+      "source_inputs": "RFC \u00a7\u00a75\u20136.6; seven planes and transition inventory",
+      "depends_on": [
+        "WO-164",
+        "WO-150"
+      ],
+      "action": "Migrate scheduler, cron and event hooks to submit the same typed intents.",
+      "acceptance": "Each recurring fixture produces one operation ID with trigger provenance and replay protection.",
+      "evidence_key": "work-orders/WO-166/receipt",
+      "initial_status": "unassessed"
+    },
+    {
+      "id": "WO-167",
+      "section": "17 \u00b7 Remove secondary command paths",
+      "source_inputs": "RFC \u00a7\u00a75\u20136.6; seven planes and transition inventory",
+      "depends_on": [
+        "WO-164",
+        "WO-150"
+      ],
+      "action": "Restrict queue consumers and storage adapters to governor-dispatched service identities.",
+      "acceptance": "Ordinary application credentials cannot submit an ungoverned effect at the destination.",
+      "evidence_key": "work-orders/WO-167/receipt",
+      "initial_status": "unassessed"
+    },
+    {
+      "id": "WO-168",
+      "section": "17 \u00b7 Remove secondary command paths",
+      "source_inputs": "RFC \u00a7\u00a75\u20136.6; seven planes and transition inventory",
+      "depends_on": [
+        "WO-165",
+        "WO-166",
+        "WO-167",
+        "WO-020"
+      ],
+      "action": "Exercise cutover and recovery on a representative transition in staging.",
+      "acceptance": "Simulated MCP failure queues/refuses new commands and the manual restores one verified request.",
+      "evidence_key": "work-orders/WO-168/receipt",
+      "initial_status": "unassessed"
+    },
+    {
+      "id": "WO-169",
+      "section": "17 \u00b7 Remove secondary command paths",
+      "source_inputs": "RFC \u00a7\u00a75\u20136.6; seven planes and transition inventory",
+      "depends_on": [
+        "WO-168",
+        "WO-162"
+      ],
+      "action": "Apply each approved transition cutover with before/after access evidence and rollback checkpoint.",
+      "acceptance": "Previously valid application write paths are denied and the private MCP path still succeeds for each migrated transition.",
+      "evidence_key": "work-orders/WO-169/receipt",
+      "initial_status": "unassessed"
+    },
+    {
+      "id": "WO-170",
+      "section": "17 \u00b7 Remove secondary command paths",
+      "source_inputs": "RFC \u00a7\u00a75\u20136.6; seven planes and transition inventory",
+      "depends_on": [
+        "WO-169",
+        "WO-163"
+      ],
+      "action": "Reconcile every T-class and plane against command inventory and actual destination grants.",
+      "acceptance": "Publish per-transition exclusive/partial/unknown verdicts; root exceptions are individually documented.",
+      "evidence_key": "work-orders/WO-170/receipt",
+      "initial_status": "unassessed"
+    },
+    {
+      "id": "WO-171",
+      "section": "18 \u00b7 Verify boundaries, recovery and evidence",
+      "source_inputs": "RFC \u00a7\u00a73\u20136; fixture identities, isolated destinations and independent verifier",
+      "depends_on": [
+        "WO-140",
+        "WO-148"
+      ],
+      "action": "Run wrong-principal, wrong-audience and cross-object fixture requests.",
+      "acceptance": "Each yields its expected refusal code and an unchanged destination.",
+      "evidence_key": "work-orders/WO-171/receipt",
+      "initial_status": "unassessed"
+    },
+    {
+      "id": "WO-172",
+      "section": "18 \u00b7 Verify boundaries, recovery and evidence",
+      "source_inputs": "RFC \u00a7\u00a73\u20136; fixture identities, isolated destinations and independent verifier",
+      "depends_on": [
+        "WO-139",
+        "WO-148"
+      ],
+      "action": "Run expired, revoked, policy-stale and over-budget grant fixtures.",
+      "acceptance": "Denial occurs before effect; each reason is independently observable.",
+      "evidence_key": "work-orders/WO-172/receipt",
+      "initial_status": "unassessed"
+    },
+    {
+      "id": "WO-173",
+      "section": "18 \u00b7 Verify boundaries, recovery and evidence",
+      "source_inputs": "RFC \u00a7\u00a73\u20136; fixture identities, isolated destinations and independent verifier",
+      "depends_on": [
+        "WO-138",
+        "WO-148"
+      ],
+      "action": "Run a composition whose child requests broader scope than its parent.",
+      "acceptance": "Governor or owner refuses the child and no unauthorized descendant executes.",
+      "evidence_key": "work-orders/WO-173/receipt",
+      "initial_status": "unassessed"
+    },
+    {
+      "id": "WO-174",
+      "section": "18 \u00b7 Verify boundaries, recovery and evidence",
+      "source_inputs": "RFC \u00a7\u00a73\u20136; fixture identities, isolated destinations and independent verifier",
+      "depends_on": [
+        "WO-124",
+        "WO-125"
+      ],
+      "action": "Query graph search, autocomplete, counts, cursors and evidence as two principals.",
+      "acceptance": "Test fixture\u2019s restricted identifiers are absent from all unauthorized response surfaces.",
+      "evidence_key": "work-orders/WO-174/receipt",
+      "initial_status": "unassessed"
+    },
+    {
+      "id": "WO-175",
+      "section": "18 \u00b7 Verify boundaries, recovery and evidence",
+      "source_inputs": "RFC \u00a7\u00a73\u20136; fixture identities, isolated destinations and independent verifier",
+      "depends_on": [
+        "WO-063",
+        "WO-125"
+      ],
+      "action": "Ingest an inert document containing text resembling a tool instruction.",
+      "acceptance": "It remains searchable as source text; ingest causes zero tool dispatches.",
+      "evidence_key": "work-orders/WO-175/receipt",
+      "initial_status": "unassessed"
+    },
+    {
+      "id": "WO-176",
+      "section": "18 \u00b7 Verify boundaries, recovery and evidence",
+      "source_inputs": "RFC \u00a7\u00a73\u20136; fixture identities, isolated destinations and independent verifier",
+      "depends_on": [
+        "WO-147"
+      ],
+      "action": "Verify sampled receipt signatures and checkpoint inclusion using existing public verification material.",
+      "acceptance": "A modified receipt fails, a valid receipt passes, and both outcomes are separate from effect verification.",
+      "evidence_key": "work-orders/WO-176/receipt",
+      "initial_status": "unassessed"
+    },
+    {
+      "id": "WO-177",
+      "section": "18 \u00b7 Verify boundaries, recovery and evidence",
+      "source_inputs": "RFC \u00a7\u00a73\u20136; fixture identities, isolated destinations and independent verifier",
+      "depends_on": [
+        "WO-088",
+        "WO-143"
+      ],
+      "action": "Inject controlled process termination at ingest checkpoint and job-journal boundaries in a disposable environment.",
+      "acceptance": "Recovered manifests and destination counts match uninterrupted baselines.",
+      "evidence_key": "work-orders/WO-177/receipt",
+      "initial_status": "unassessed"
+    },
+    {
+      "id": "WO-178",
+      "section": "18 \u00b7 Verify boundaries, recovery and evidence",
+      "source_inputs": "RFC \u00a7\u00a73\u20136; fixture identities, isolated destinations and independent verifier",
+      "depends_on": [
+        "WO-097"
+      ],
+      "action": "Simulate parallel reservations, retry, cancellation and unresolved provider billing.",
+      "acceptance": "Actual plus open commitments stay within USD 250 and no failed reservation becomes available twice.",
+      "evidence_key": "work-orders/WO-178/receipt",
+      "initial_status": "unassessed"
+    },
+    {
+      "id": "WO-179",
+      "section": "18 \u00b7 Verify boundaries, recovery and evidence",
+      "source_inputs": "RFC \u00a7\u00a73\u20136; fixture identities, isolated destinations and independent verifier",
+      "depends_on": [
+        "WO-170"
+      ],
+      "action": "Replay one allowed and one old-path-denied case per applicable transition against controlled fixtures.",
+      "acceptance": "Coverage table binds the independent result, policy revision and resource owner to every verdict.",
+      "evidence_key": "work-orders/WO-179/receipt",
+      "initial_status": "unassessed"
+    },
+    {
+      "id": "WO-180",
+      "section": "18 \u00b7 Verify boundaries, recovery and evidence",
+      "source_inputs": "RFC \u00a7\u00a73\u20136; fixture identities, isolated destinations and independent verifier",
+      "depends_on": [
+        "WO-171",
+        "WO-172",
+        "WO-173",
+        "WO-174",
+        "WO-175",
+        "WO-176",
+        "WO-177",
+        "WO-178",
+        "WO-179"
+      ],
+      "action": "Publish verification results and reopen failed tasks with minimal reproducing fixture IDs.",
+      "acceptance": "Aggregate result reconciles to individual pass/fail/blocked counts; open failures remain visible.",
+      "evidence_key": "work-orders/WO-180/receipt",
+      "initial_status": "unassessed"
+    },
+    {
+      "id": "WO-181",
+      "section": "19 \u00b7 Operate the production queue",
+      "source_inputs": "RFC \u00a76; existing register, ledger, matrix and manual system",
+      "depends_on": [
+        "WO-008",
+        "WO-009"
+      ],
+      "action": "Configure the existing factory to claim ready IDs in dependency order, using its current worker interface.",
+      "acceptance": "A worker receives exact input IDs, dependency receipts, pass test and expected output.",
+      "evidence_key": "work-orders/WO-181/receipt",
+      "initial_status": "unassessed"
+    },
+    {
+      "id": "WO-182",
+      "section": "19 \u00b7 Operate the production queue",
+      "source_inputs": "RFC \u00a76; existing register, ledger, matrix and manual system",
+      "depends_on": [
+        "WO-181"
+      ],
+      "action": "Reconcile runnable, leased, failed and stalled work through the existing production monitor.",
+      "acceptance": "A worker expiry requeues the same logical task while independent ready work keeps moving.",
+      "evidence_key": "work-orders/WO-182/receipt",
+      "initial_status": "unassessed"
+    },
+    {
+      "id": "WO-183",
+      "section": "19 \u00b7 Operate the production queue",
+      "source_inputs": "RFC \u00a76; existing register, ledger, matrix and manual system",
+      "depends_on": [
+        "WO-181"
+      ],
+      "action": "Partition large work by source occurrence, archive member range, month or transition.",
+      "acceptance": "A parent closes only when shard manifests sum to its denominator without holes or overlaps.",
+      "evidence_key": "work-orders/WO-183/receipt",
+      "initial_status": "unassessed"
+    },
+    {
+      "id": "WO-184",
+      "section": "19 \u00b7 Operate the production queue",
+      "source_inputs": "RFC \u00a76; existing register, ledger, matrix and manual system",
+      "depends_on": [
+        "WO-182"
+      ],
+      "action": "Route a recoverable failure to the owning lane with evidence and a precise retry condition.",
+      "acceptance": "Retry retains input and attempt history; repeated failure never increments verified completion.",
+      "evidence_key": "work-orders/WO-184/receipt",
+      "initial_status": "unassessed"
+    },
+    {
+      "id": "WO-185",
+      "section": "19 \u00b7 Operate the production queue",
+      "source_inputs": "RFC \u00a76; existing register, ledger, matrix and manual system",
+      "depends_on": [
+        "WO-182"
+      ],
+      "action": "Route missing external sources or operator-owned choices to the existing decision register.",
+      "acceptance": "Each blocker records owner, exact missing item, attempted routes, dependent tasks and runnable alternatives.",
+      "evidence_key": "work-orders/WO-185/receipt",
+      "initial_status": "unassessed"
+    },
+    {
+      "id": "WO-186",
+      "section": "19 \u00b7 Operate the production queue",
+      "source_inputs": "RFC \u00a76; existing register, ledger, matrix and manual system",
+      "depends_on": [
+        "WO-183"
+      ],
+      "action": "Bind changes in source versions after the watermark to a successor build.",
+      "acceptance": "Current denominator remains reproducible; the delta queue contains every observed new revision.",
+      "evidence_key": "work-orders/WO-186/receipt",
+      "initial_status": "unassessed"
+    },
+    {
+      "id": "WO-187",
+      "section": "19 \u00b7 Operate the production queue",
+      "source_inputs": "RFC \u00a76; existing register, ledger, matrix and manual system",
+      "depends_on": [
+        "WO-089",
+        "WO-100",
+        "WO-110",
+        "WO-120"
+      ],
+      "action": "Generate a read-only campaign view with distinct recovery, search, graph and operational metrics.",
+      "acceptance": "Displayed totals reconcile to queryable manifests and show the build watermark.",
+      "evidence_key": "work-orders/WO-187/receipt",
+      "initial_status": "unassessed"
+    },
+    {
+      "id": "WO-188",
+      "section": "19 \u00b7 Operate the production queue",
+      "source_inputs": "RFC \u00a76; existing register, ledger, matrix and manual system",
+      "depends_on": [
+        "WO-117",
+        "WO-146",
+        "WO-160",
+        "WO-168"
+      ],
+      "action": "Index manual sections for restore, ingest resume, source lookup, lease denial and control restoration.",
+      "acceptance": "Each workflow resolves from a stable section ID and tested revision.",
+      "evidence_key": "work-orders/WO-188/receipt",
+      "initial_status": "unassessed"
+    },
+    {
+      "id": "WO-189",
+      "section": "19 \u00b7 Operate the production queue",
+      "source_inputs": "RFC \u00a76; existing register, ledger, matrix and manual system",
+      "depends_on": [
+        "WO-184",
+        "WO-185"
+      ],
+      "action": "Run a shift handoff with a second worker using only the register, receipts and addressed manual.",
+      "acceptance": "Worker resumes a blocked/retried fixture without duplicate side effect or oral instructions.",
+      "evidence_key": "work-orders/WO-189/receipt",
+      "initial_status": "unassessed"
+    },
+    {
+      "id": "WO-190",
+      "section": "19 \u00b7 Operate the production queue",
+      "source_inputs": "RFC \u00a76; existing register, ledger, matrix and manual system",
+      "depends_on": [
+        "WO-186",
+        "WO-187",
+        "WO-188",
+        "WO-189"
+      ],
+      "action": "Archive the campaign state and verify restart from the archived state.",
+      "acceptance": "Another process reconstructs the same verified, runnable and blocked sets from durable records.",
+      "evidence_key": "work-orders/WO-190/receipt",
+      "initial_status": "unassessed"
+    },
+    {
+      "id": "WO-191",
+      "section": "20 \u00b7 Close on observed outcomes",
+      "source_inputs": "RFC \u00a76; independent verification, frozen sources and target hardware",
+      "depends_on": [
+        "WO-030",
+        "WO-050",
+        "WO-069",
+        "WO-070",
+        "WO-089"
+      ],
+      "action": "Re-enumerate accessible scope at frozen source revisions and reconcile the final source-month-format matrix.",
+      "acceptance": "Every row shows denominator, counts, residual and coverage method; unknowns remain explicit.",
+      "evidence_key": "work-orders/WO-191/receipt",
+      "initial_status": "unassessed"
+    },
+    {
+      "id": "WO-192",
+      "section": "20 \u00b7 Close on observed outcomes",
+      "source_inputs": "RFC \u00a76; independent verification, frozen sources and target hardware",
+      "depends_on": [
+        "WO-040",
+        "WO-090",
+        "WO-191"
+      ],
+      "action": "Verify raw recovery through independent reads, including every sole-copy witness and a deterministic stratified sample elsewhere.",
+      "acceptance": "All selected bytes match; record sample seed, population, sample size and monthly coverage.",
+      "evidence_key": "work-orders/WO-192/receipt",
+      "initial_status": "unassessed"
+    },
+    {
+      "id": "WO-193",
+      "section": "20 \u00b7 Close on observed outcomes",
+      "source_inputs": "RFC \u00a76; independent verification, frozen sources and target hardware",
+      "depends_on": [
+        "WO-094",
+        "WO-098",
+        "WO-099",
+        "WO-100",
+        "WO-191"
+      ],
+      "action": "Reconcile exact search and embeddings to their distinct eligible populations.",
+      "acceptance": "Every eligible item has an index/vector or named failure; publish all three counts and index versions.",
+      "evidence_key": "work-orders/WO-193/receipt",
+      "initial_status": "unassessed"
+    },
+    {
+      "id": "WO-194",
+      "section": "20 \u00b7 Close on observed outcomes",
+      "source_inputs": "RFC \u00a76; independent verification, frozen sources and target hardware",
+      "depends_on": [
+        "WO-055",
+        "WO-057",
+        "WO-059",
+        "WO-060",
+        "WO-070"
+      ],
+      "action": "Publish case verdicts for scheduler, four February SVG claims, all 356 export-only IDs and the live tail.",
+      "acceptance": "Each claim points to bytes, verified derivative, conflict or open loss with its provenance.",
+      "evidence_key": "work-orders/WO-194/receipt",
+      "initial_status": "unassessed"
+    },
+    {
+      "id": "WO-195",
+      "section": "20 \u00b7 Close on observed outcomes",
+      "source_inputs": "RFC \u00a76; independent verification, frozen sources and target hardware",
+      "depends_on": [
+        "WO-129",
+        "WO-130",
+        "WO-154"
+      ],
+      "action": "Repeat end-user discovery benchmarks at the final graph revision and on declared hardware.",
+      "acceptance": "Report all ten workflows, cold/warm timing, independent operator result and failed targets.",
+      "evidence_key": "work-orders/WO-195/receipt",
+      "initial_status": "unassessed"
+    },
+    {
+      "id": "WO-196",
+      "section": "20 \u00b7 Close on observed outcomes",
+      "source_inputs": "RFC \u00a76; independent verification, frozen sources and target hardware",
+      "depends_on": [
+        "WO-150",
+        "WO-160",
+        "WO-170",
+        "WO-180"
+      ],
+      "action": "Exercise the complete recovery-assertion workflow through private MCP after final transition cutover.",
+      "acceptance": "One authorized effect, one independent receipt, old-route refusals and offline disposition are verified.",
+      "evidence_key": "work-orders/WO-196/receipt",
+      "initial_status": "unassessed"
+    },
+    {
+      "id": "WO-197",
+      "section": "20 \u00b7 Close on observed outcomes",
+      "source_inputs": "RFC \u00a76; independent verification, frozen sources and target hardware",
+      "depends_on": [
+        "WO-020",
+        "WO-079",
+        "WO-090",
+        "WO-190"
+      ],
+      "action": "Restore final DB, graph, job state and manual indexes into a clean destination from backups.",
+      "acceptance": "Independent operator resolves source \u2192 assertion \u2192 capability \u2192 receipt using restored material.",
+      "evidence_key": "work-orders/WO-197/receipt",
+      "initial_status": "unassessed"
+    },
+    {
+      "id": "WO-198",
+      "section": "20 \u00b7 Close on observed outcomes",
+      "source_inputs": "RFC \u00a76; independent verification, frozen sources and target hardware",
+      "depends_on": [
+        "WO-191",
+        "WO-192",
+        "WO-193",
+        "WO-194",
+        "WO-195",
+        "WO-196",
+        "WO-197"
+      ],
+      "action": "Audit each task, denominator, artifact and evidence link against the frozen RFC.",
+      "acceptance": "Every finished claim has a reproducible pass; each unresolved loss or control gap appears in the final exception list.",
+      "evidence_key": "work-orders/WO-198/receipt",
+      "initial_status": "unassessed"
+    },
+    {
+      "id": "WO-199",
+      "section": "20 \u00b7 Close on observed outcomes",
+      "source_inputs": "RFC \u00a76; independent verification, frozen sources and target hardware",
+      "depends_on": [
+        "WO-198"
+      ],
+      "action": "Issue separate verdicts for recovery, timeline promotion, exact search, embeddings, graph navigation and MCP exclusivity.",
+      "acceptance": "Each verdict has scope, evidence and residual; partial builds cannot receive an estate-wide complete label.",
+      "evidence_key": "work-orders/WO-199/receipt",
+      "initial_status": "unassessed"
+    },
+    {
+      "id": "WO-200",
+      "section": "20 \u00b7 Close on observed outcomes",
+      "source_inputs": "RFC \u00a76; independent verification, frozen sources and target hardware",
+      "depends_on": [
+        "WO-199"
+      ],
+      "action": "Deliver the final operator handoff, append closure or partial-build receipt, and continue any reachable corrective work.",
+      "acceptance": "Report verified task count, remaining cases and reopening triggers; the full campaign closes only when all applicable acceptance conditions and recovery claims are proven.",
+      "evidence_key": "work-orders/WO-200/receipt",
+      "initial_status": "unassessed"
+    }
+  ]
+}

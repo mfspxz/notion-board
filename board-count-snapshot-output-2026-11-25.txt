@@ -1,0 +1,166 @@
+# NOX-144 board-count snapshot — run 2026-11-25T22:33:53Z
+# LIVE QDS COUNT(*) at 2026-11-25T22:33:01Z returned total=5203; subsequent GROUP BY hit usage_limit_reached (allowance exhausted, resets ~60m) — grouped counts below from LOCAL MIRROR fallback per lane brief.
+BOARD TOTAL (LOCAL MIRROR union of rows_*.jsonl): 5200
+
+== BY PROJECT (26 groups, sum=5200) ==
+200	Diogenes
+200	Full-Send Campaign
+200	Coombs Map
+200	Park Send Wreck
+200	Fourthwheel
+200	SkidZ
+200	Noter
+200	Legal Library
+200	SupDox
+200	Exchange
+200	Krampus / CHIMNEY
+200	Indy_Reads
+200	Memory System
+200	Workflow Wizard
+200	WO-200 Bundle
+200	Spec Reconciliation
+200	Backup and Data
+200	CuteCity C2
+200	Cross-AI Excavation
+200	Cute City Website
+200	Estate Infrastructure
+200	Notion Organization
+200	Soleita Festival
+200	KTCP
+200	Cleo Iris Art
+200	Salt Spring Slasher
+
+== BY STATUS (10 groups, sum=5200) ==
+4243	QUEUED
+514	SPECIFIED
+128	BLOCKED
+126	IN-FLIGHT
+86	TEST-VERIFIED
+61	IMPLEMENTED
+36	DISCOVERED
+4	COMPLETE
+1	OPERATIONALLY-VERIFIED
+1	SECURITY-VERIFIED
+
+== BY SOURCE (118 groups, sum=5200) ==
+199	Expansion Wave 19
+199	Expansion Wave 14
+199	Expansion Wave 17
+199	Expansion Wave 7
+199	Expansion Wave 9
+199	Expansion Wave 12
+199	Expansion Wave 13
+199	Expansion Wave 16
+199	Expansion Wave 10
+199	Expansion Wave 8
+199	Expansion Wave 11
+199	Expansion Wave 15
+199	Expansion Wave 18
+198	Expansion Wave 21
+198	Expansion Wave 20
+198	Expansion Wave 24
+198	Expansion Wave 22
+198	Expansion Wave 23
+197	Expansion Wave 5
+197	Expansion Wave 6
+188	Expansion Wave 3
+152	Expansion Wave 1
+150	skidzontheblock/docs/production-package/PRODUCTION-PACKAGE.md
+115	Expansion Wave 2
+95	Expansion Wave 4
+78	spec-reconciliation/requirement-matrix.csv
+36	memory-system/BUILD-STATE.md (+ addendums 1-4 and signed unit receipts)
+36	skidzontheblock/FACTORY-QUEUE.md
+27	spec-reconciliation/WO-UF-EVIDENCE-1..4 + WO-R9C-FINDINGS
+24	full-send/REGISTER.md
+12	main-chat todo set
+12	MASTER-WORKLIST-2026-11-22.md §G
+10	wo-200/work-orders.json §01 · Open the campaign + DISPOSITIONS.md
+10	wo-200/work-orders.json §02 · Restore the independent baseline + DISPOSITIONS.md
+10	wo-200/work-orders.json §03 · Enumerate surviving surfaces + DISPOSITIONS.md
+10	wo-200/work-orders.json §04 · Preserve bytes and provenance + DISPOSITIONS.md
+10	wo-200/work-orders.json §05 · Open containers and chase references + DISPOSITIONS.md
+10	wo-200/work-orders.json §06 · Recover historical witnesses + DISPOSITIONS.md
+10	wo-200/work-orders.json §07 · Recover work beyond known project names + DISPOSITIONS.md
+10	wo-200/work-orders.json §08 · Reconcile the timeline schema + DISPOSITIONS.md
+10	wo-200/work-orders.json §09 · Build and replay the full hypertimeline + DISPOSITIONS.md
+10	wo-200/work-orders.json §10 · Make recovery searchable offline + DISPOSITIONS.md
+10	wo-200/work-orders.json §11 · Build the cross-plane identity map + DISPOSITIONS.md
+10	wo-200/work-orders.json §12 · Register composable capabilities + DISPOSITIONS.md
+10	wo-200/work-orders.json §13 · Deliver human and machine navigation + DISPOSITIONS.md
+10	wo-200/work-orders.json §14 · Establish private MCP authority + DISPOSITIONS.md
+10	wo-200/work-orders.json §15 · Execute and verify one real composition + DISPOSITIONS.md
+10	wo-200/work-orders.json §16 · Preserve offline and disconnected operation + DISPOSITIONS.md
+10	wo-200/work-orders.json §17 · Remove secondary command paths + DISPOSITIONS.md
+10	wo-200/work-orders.json §18 · Verify boundaries, recovery and evidence + DISPOSITIONS.md
+10	wo-200/work-orders.json §19 · Operate the production queue + DISPOSITIONS.md
+10	wo-200/work-orders.json §20 · Close on observed outcomes + DISPOSITIONS.md
+10	MASTER-WORKLIST-2026-11-22.md §E (source: COVERAGE-MAP)
+9	Notion — Website Dev & GIS — Project Factory (existing pages, inventoried 2026-11-23)
+8	memory-system/BUILD-STATE.md — Open decisions register
+7	MASTER-WORKLIST-2026-11-22.md §C (source: FACTORY-QUEUE)
+5	MASTER-WORKLIST-2026-11-22.md §F (source: session record)
+3	MASTER-WORKLIST-2026-11-22.md §D (source: non-rust-inventory §3)
+3	MASTER-WORKLIST-2026-11-22.md §D (source: wasm-slice-3)
+1	MASTER-WORKLIST-2026-11-22.md §A (source: Notion row 32; ledger GAP-BOOT-002)
+1	MASTER-WORKLIST-2026-11-22.md §A (source: utilization-receipts.md)
+1	MASTER-WORKLIST-2026-11-22.md §A (source: goal d1-read-burn-culprit-hunt; session record)
+1	MASTER-WORKLIST-2026-11-22.md §A (source: decomposition GAP-10; non-rust-inventory §2)
+1	MASTER-WORKLIST-2026-11-22.md §A (source: decomposition GAP-01)
+1	MASTER-WORKLIST-2026-11-22.md §A (source: decomposition GAP-02; wasm slices 1–2)
+1	MASTER-WORKLIST-2026-11-22.md §A (source: decomposition GAP-22; wasm-slice-2)
+1	MASTER-WORKLIST-2026-11-22.md §A (source: decomposition GAP-11; wasm-slice-3)
+1	MASTER-WORKLIST-2026-11-22.md §A (source: non-rust-inventory §3; session record)
+1	MASTER-WORKLIST-2026-11-22.md §A (source: non-rust-inventory §1)
+1	MASTER-WORKLIST-2026-11-22.md §A (source: decomposition GAP-03)
+1	MASTER-WORKLIST-2026-11-22.md §A (source: decomposition GAP-05)
+1	MASTER-WORKLIST-2026-11-22.md §A (source: decomposition GAP-04)
+1	MASTER-WORKLIST-2026-11-22.md §A (source: decomposition GAP-06)
+1	MASTER-WORKLIST-2026-11-22.md §A (source: session record; ledger watchdog incidents (tail))
+1	MASTER-WORKLIST-2026-11-22.md §A (source: authorship/ (counts.md, files.csv; kimi-round1 raw + 2 error files present))
+1	MASTER-WORKLIST-2026-11-22.md §A (source: wasm-slice-2)
+1	MASTER-WORKLIST-2026-11-22.md §B (source: Zack's order 2026-11-22; session record)
+1	MASTER-WORKLIST-2026-11-22.md §B (source: goal odin-map-screenshot-verification; non-rust-inventory §2)
+1	MASTER-WORKLIST-2026-11-22.md §B (source: goal fourthwheel-june-september-restore; session record)
+1	MASTER-WORKLIST-2026-11-22.md §B (source: session record (Fourthwheel assessment P0))
+1	MASTER-WORKLIST-2026-11-22.md §B (source: session record (plan delivered Nov 22))
+1	MASTER-WORKLIST-2026-11-22.md §B (source: goal break-muse-dossier-and-article; session record)
+1	MASTER-WORKLIST-2026-11-22.md §B (source: Notion row 27; goal vancan-rename-from-canswer)
+1	MASTER-WORKLIST-2026-11-22.md §B (source: goal innovate-bc-microgrant-application; Notion row 16)
+1	MASTER-WORKLIST-2026-11-22.md §B (source: FACTORY-QUEUE; goals below in §C/D)
+1	MASTER-WORKLIST-2026-11-22.md §B (source: goal richmond-launchpad-steveston-by-trike-application; Notion row 17)
+1	MASTER-WORKLIST-2026-11-22.md §B (source: goals harbour-green-cute-city-tricycles-base, build-barebones-cute-city-trike-with-alpine-and-envo)
+1	MASTER-WORKLIST-2026-11-22.md §B (source: session record; non-rust-inventory §2 (OWED + UNVERIFIED SOURCE))
+1	MASTER-WORKLIST-2026-11-22.md §C (source: FACTORY-QUEUE U-005/U-006)
+1	MASTER-WORKLIST-2026-11-22.md §C (source: FACTORY-QUEUE U-010)
+1	MASTER-WORKLIST-2026-11-22.md §C (source: PRODUCTION-PACKAGE.md; git log)
+1	MASTER-WORKLIST-2026-11-22.md §C (source: game-web-surfaces.md)
+1	MASTER-WORKLIST-2026-11-22.md §D (source: non-rust-inventory §2; wasm-slice-3 (see disagreement #1))
+1	MASTER-WORKLIST-2026-11-22.md §D (source: non-rust-inventory §2)
+1	MASTER-WORKLIST-2026-11-22.md §D (source: game-web-surfaces.md; non-rust-inventory §3)
+1	MASTER-WORKLIST-2026-11-22.md §D (source: non-rust-inventory §§1,3)
+1	MASTER-WORKLIST-2026-11-22.md §D (source: non-rust-inventory §4)
+1	MASTER-WORKLIST-2026-11-22.md §D (source: wasm-slice-2)
+1	MASTER-WORKLIST-2026-11-22.md §D (source: wasm slices 1, 3)
+1	MASTER-WORKLIST-2026-11-22.md §D (source: wasm-slice-1)
+1	MASTER-WORKLIST-2026-11-22.md §D (source: decomposition GAP-07)
+1	MASTER-WORKLIST-2026-11-22.md §D (source: decomposition GAP list)
+1	MASTER-WORKLIST-2026-11-22.md §E (source: COVERAGE-MAP; Notion row 26)
+1	main-chat todo set / game-dev chat
+1	main-chat todo set + WIZARD-INTENT.md sha d6c1b139…
+1	main-chat todo set + ouroboros/EMBEDDING-BACKLOG-2026-11-22.md
+1	main-chat todo set + full-send/DATA-MAP-2026-11-23.md
+1	main-chat todo set + full-send/BACKUP-INVENTORY-2026-11-23.md
+1	full-send/REGISTER.md — BACKUP + MONOREPO section
+1	MASTER-WORKLIST-2026-11-22.md §F (source: Notion row 31; nim-diagnosis)
+1	MASTER-WORKLIST-2026-11-22.md §F (source: Notion row 20; session record)
+1	MASTER-WORKLIST-2026-11-22.md §F (source: Notion row 28)
+1	MASTER-WORKLIST-2026-11-22.md §F (source: Notion row 29)
+1	MASTER-WORKLIST-2026-11-22.md §F (source: Notion row 36)
+1	MASTER-WORKLIST-2026-11-22.md §F (source: Notion rows 12–14)
+1	MASTER-WORKLIST-2026-11-22.md §F (source: Notion rows 22–24)
+1	MASTER-WORKLIST-2026-11-22.md §F (source: session record; Notion row 33)
+1	Expansion Wave 25
+
+AGREEMENT: project_sum=5200 status_sum=5200 source_sum=5200 board_total=5200 -> AGREE
+exit=0

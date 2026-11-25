@@ -1,0 +1,44 @@
+{
+  "input": "37-repomix-output-1-.txt",
+  "sha256": "52d419e221c363b4ce018b55a94b70489794ad6804080f4ac7dc89efea2d0186",
+  "bytes": 32568767,
+  "convention": "payload begins after opening tag newline and ends immediately before closing tag; hashes attest packed representations",
+  "recovered": [
+    {
+      "path": "scripts/absurd/ge_okay_lane.py",
+      "bytes": 5333,
+      "sha256": "84ef95e1acbe59e4e009a5e40fc77644980849ed48313a9298890df77081cd6a",
+      "start": 3863009,
+      "end": 3868342
+    },
+    {
+      "path": "scripts/shift_scheduling/rust_prototype/src/main.rs",
+      "bytes": 41601,
+      "sha256": "64d59831f49202d3f858f17d6d8434d38ad0cc11af9042b6f05a7de004f653aa",
+      "start": 21497205,
+      "end": 21538806
+    },
+    {
+      "path": "scripts/shift_scheduling/rust_prototype/src/scheduler.rs",
+      "bytes": 14121,
+      "sha256": "a54f978ea00d89ee750932faf30223d6ed0607faeba8dde8babc77e9fc24613f",
+      "start": 21538886,
+      "end": 21553007
+    },
+    {
+      "path": "scripts/shift_scheduling/rust_prototype/Cargo.toml",
+      "bytes": 503,
+      "sha256": "ba254167c8957de6426e9803ae4f04aa56af36e87574d9def212740e4a3b6d96",
+      "start": 21553081,
+      "end": 21553584
+    },
+    {
+      "path": "scripts/shift_scheduling/scenarios/fyre_fest.py",
+      "bytes": 28655,
+      "sha256": "b41b03097f4afdbdef9f59e612cfa102c8cd20a710ccf96b3fbed4d7b8324ff8",
+      "start": 21553655,
+      "end": 21582310
+    }
+  ],
+  "indexed_members": 3834
+}

@@ -1,0 +1,6 @@
+# NOX-106 — Decision Record: Dogfood Loop board disposition verdict (PROPOSAL, decision field empty)
+- Surface: Dogfood Loop — Live Task Board, page 3f598a9c-4d31-8123-8ad5-deb08ce29c65 (a page of track todos, not a database; also parents the Tasks DB per NOX-105's evidence — live fetch shows Tasks' parent is Exocortex — Command Centre; the parenting claim in NOX-105 is NOT confirmed live and is flagged here).
+- Audit counts available: NOX-105 (the audit this record must cite) is still QUEUED — no audit counts exist. Substitute live counts from this lane's fetch (2026-11-25, page as of 2026-10-26T16:38Z): 13 track todos — 7 checked (done), 6 unchecked (running/queued); page last edited 2026-10-26; 0 todos touched since Oct 26 is consistent with the page timestamp but not independently audited per-todo.
+- Dispositions offered: (a) freeze-as-archive; (b) keep-live.
+- Work Order Log preservation: the Work Order Log page (3f698a9c-4d31-8154-a3ec-fddbe0d84c84, 14 dated entries Oct 10–26 per EXPANSION-NOTIONORG) is a SEPARATE page, not a child of the Dogfood board — its historical status is preserved under either disposition; freezing the Dogfood board does not touch it.
+- Decision: [EMPTY — Zack's field]
